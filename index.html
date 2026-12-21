@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>병·의원 원페이지 포트폴리오 | 진료과목별 홈페이지 제작 사례</title>
+  <meta name="description" content="정신건강의학과·치과·피부과·정형외과 등 진료과목별 브랜드 컬러와 공간 무드, 장비·진료 구성을 반영한 반응형 원페이지 병원 홈페이지 포트폴리오입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Serif+KR:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <style>
+    :root {
+      --bg: #F6F7F9;
+      --surface: #FFFFFF;
+      --ink: #11161C;
+      --ink-soft: #525B66;
+      --line: #E3E7ED;
+      --radius: 18px;
+      --maxw: 1240px;
+      --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .wrap {
+      width: min(var(--maxw), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .hub-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 247, 249, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .hub-header .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 70px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Plus Jakarta Sans", var(--font);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #11161C;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: background .2s ease, color .2s ease;
+    }
+    .nav-links a:hover {
+      background: #EAECEF;
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hub-hero {
+      padding: 88px 0 54px;
+    }
+    .eyebrow {
+      font-family: "Plus Jakarta Sans", var(--font);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin: 0 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--ink);
+    }
+    .hub-hero h1 {
+      margin: 0 0 20px;
+      font-size: clamp(32px, 4.6vw, 52px);
+      font-weight: 750;
+      letter-spacing: -0.035em;
+      line-height: 1.18;
+      word-break: keep-all;
+    }
+    .hub-hero p {
+      margin: 0;
+      max-width: 680px;
+      font-size: clamp(15px, 1.3vw, 18px);
+      color: var(--ink-soft);
+      word-break: keep-all;
+    }
+
+    /* Filter bar */
+    .filter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-family: var(--font);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+    .filter-btn:hover {
+      border-color: #B8C0CA;
+      color: var(--ink);
+    }
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+    .count-label {
+      font-family: "Plus Jakarta Sans", var(--font);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      padding-bottom: 84px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 22px 48px rgba(17, 22, 28, 0.09);
+      border-color: var(--card-accent, #11161C);
+    }
+    .card[hidden] { display: none; }
+
+    .thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #1A1F25;
+    }
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .55s cubic-bezier(.2,.7,.2,1);
+    }
+    .card:hover .thumb img {
+      transform: scale(1.045);
+    }
+    .thumb-tint {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, var(--card-dark, rgba(17,22,28,0.72)) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .thumb-top {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .spec-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--card-accent-dark, var(--ink));
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+    .spec-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--card-accent);
+    }
+    .num-badge {
+      font-family: "Plus Jakarta Sans", var(--font);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #FFFFFF;
+      background: rgba(17, 22, 28, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .thumb-title {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 18px;
+      color: #FFFFFF;
+    }
+    .thumb-title .en {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 4px;
+    }
+    .thumb-title strong {
+      display: block;
+      font-size: clamp(22px, 2vw, 27px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      text-shadow: 0 2px 14px rgba(0,0,0,0.35);
+    }
+
+    .card-body {
+      padding: 24px 24px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 16px;
+    }
+    .meta-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+    .swatch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--card-soft);
+      color: var(--card-accent-dark);
+      font-family: "Plus Jakarta Sans", var(--font);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--card-accent);
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .tags li {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      background: #F4F5F7;
+      border: 1px solid #E8EBEF;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .font-note {
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .font-note strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .open-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--card-accent);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .open-btn:hover {
+      background: var(--card-accent-dark);
+    }
+
+    /* Typography previews on titles */
+    .card-psych .thumb-title strong { font-family: "Noto Serif KR", var(--font); font-weight: 600; letter-spacing: -0.02em; }
+    .card-dental .thumb-title .en { font-family: "Plus Jakarta Sans", var(--font); }
+    .card-derm .thumb-title .en { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 18px; letter-spacing: 0.02em; text-transform: none; }
+    .card-ortho .thumb-title .en { font-family: "Space Grotesk", sans-serif; letter-spacing: 0.14em; }
+
+    /* Palette summary strip */
+    .summary {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 56px 0;
+    }
+    .summary h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .summary p {
+      margin: 0 0 28px;
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+    .palette-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .palette-item {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      background: #FAFBFC;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color .2s ease;
+    }
+    .palette-item:hover { border-color: #BFC7D1; }
+    .palette-bar {
+      height: 10px;
+      border-radius: 999px;
+      display: flex;
+      overflow: hidden;
+    }
+    .palette-bar span { flex: 1; }
+    .palette-item strong { font-size: 14px; }
+    .palette-item small { font-size: 12px; color: var(--ink-soft); }
+
+    footer {
+      background: #11161C;
+      color: rgba(255,255,255,0.68);
+      padding: 36px 0;
+      font-size: 13px;
+    }
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; }
+      .palette-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hub-hero { padding: 64px 0 40px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hub-header .wrap { min-height: 60px; }
+      .nav-links { display: none; }
+      .palette-row { grid-template-columns: 1fr; }
+      .card-body { padding: 20px 18px 18px; }
+      .card-footer { flex-direction: column; align-items: stretch; }
+      .open-btn { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hub-header">
+    <div class="wrap">
+      <a href="./" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Clinic Web Portfolio</span>
+      </a>
+      <nav class="nav-links" aria-label="진료과목 바로가기">
+        <a href="psychiatry/">정신건강의학과</a>
+        <a href="dental/">치과</a>
+        <a href="dermatology/">피부과</a>
+        <a href="orthopedics/">정형외과</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hub-hero">
+      <div class="wrap">
+        <p class="eyebrow">Medical One-Page Archive</p>
+        <h1>진료과목의 분위기와 신뢰를 담은<br />원페이지 병원 홈페이지</h1>
+        <p>정신건강의학과·치과·피부과·정형외과 각 과의 성격에 맞춰 프라이머리 컬러, 서체, 공간 이미지, 장비 라인업, 진료 동선을 독립된 브랜드로 설계한 반응형 원페이지 제작 사례입니다.</p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="포트폴리오 목록">
+      <div class="filter-row">
+        <div class="filters" role="tablist" aria-label="진료과목 필터">
+          <button class="filter-btn active" type="button" data-filter="all">전체</button>
+          <button class="filter-btn" type="button" data-filter="psychiatry">정신건강의학과</button>
+          <button class="filter-btn" type="button" data-filter="dental">치과</button>
+          <button class="filter-btn" type="button" data-filter="dermatology">피부과</button>
+          <button class="filter-btn" type="button" data-filter="orthopedics">정형외과</button>
+        </div>
+        <span class="count-label" id="countLabel">4 / 4 Clinics</span>
+      </div>
+
+      <div class="grid">
+        <!-- 01 Psychiatry -->
+        <article class="card card-psych" data-cat="psychiatry" style="--card-accent:#4E7262; --card-accent-dark:#314D41; --card-soft:#E1EAE5; --card-dark:rgba(26,37,32,0.82);">
+          <a href="psychiatry/" class="thumb" aria-label="윤슬 정신건강의학과의원 바로가기">
+            <img src="psychiatry/assets/img/hero-poster.jpg" alt="윤슬 정신건강의학과의원 공간 히어로" loading="eager" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>정신건강의학과</span>
+              <span class="num-badge">01</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">Yoonseul Psychiatry Clinic</span>
+              <strong>윤슬 정신건강의학과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#4E7262 · Sage Forest</span>
+              <span>교대역 3번 출구 · 강도윤 대표원장</span>
+            </div>
+            <p class="card-desc">고요한 새벽숲과 서정적 치유 무드. 한글 명조 타이틀, 24px 부드러운 곡선, 아치형 원장 창 프레임과 실시간 진료상태·상담 동선을 담았습니다.</p>
+            <ul class="tags">
+              <li>QEEG · HRV · CAT · CNSVS</li>
+              <li>rTMS · tDCS · PBM</li>
+              <li>증상·치료 6탭</li>
+              <li>비급여 모달 · FAQ</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Noto Serif KR</strong> + Pretendard</span>
+              <a href="psychiatry/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 Dental -->
+        <article class="card card-dental" data-cat="dental" style="--card-accent:#0D7377; --card-accent-dark:#085053; --card-soft:#E0F1F1; --card-dark:rgba(12,33,36,0.82);">
+          <a href="dental/" class="thumb" aria-label="온아치과의원 바로가기">
+            <img src="dental/assets/img/hero-poster.jpg" alt="온아치과의원 공간 히어로" loading="eager" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>치과</span>
+              <span class="num-badge">02</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">Ona Dental Clinic</span>
+              <strong>온아치과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#0D7377 · Clean Aqua Teal</span>
+              <span>잠실역 8번 출구 · 박준호 대표원장</span>
+            </div>
+            <p class="card-desc">티 없이 맑은 화이트와 아쿠아 틸의 스칸디나비안 정밀 무드. 플로팅 글래스 필 헤더, 신뢰 지표 바, 자연치아 보존 5단계 도식을 구성했습니다.</p>
+            <ul class="tags">
+              <li>Osstem T2 Plus 3D CT</li>
+              <li>3Shape TRIOS 5</li>
+              <li>ZEISS EXTARO 300</li>
+              <li>보존 5단계 · 약도</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Plus Jakarta Sans</strong> + Pretendard</span>
+              <a href="dental/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 Dermatology -->
+        <article class="card card-derm" data-cat="dermatology" style="--card-accent:#8E4A5C; --card-accent-dark:#693141; --card-soft:#F5E6EB; --card-dark:rgba(33,18,23,0.84);">
+          <a href="dermatology/" class="thumb" aria-label="담윤피부과의원 바로가기">
+            <img src="dermatology/assets/img/hero-poster.jpg" alt="담윤피부과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>피부과</span>
+              <span class="num-badge">03</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">L’éclat, naturellement.</span>
+              <strong>담윤피부과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#8E4A5C · Rose Plum</span>
+              <span>신사역 1번 출구 · 서하은 대표원장</span>
+            </div>
+            <p class="card-desc">실크 블러시와 벨벳 플럼의 파리지앵 뷰티 아뜰리에 무드. 대형 이탤릭 매거진 타이포, 4px 직각과 아치형 오프셋 프레임 대비로 차별화했습니다.</p>
+            <ul class="tags">
+              <li>Ultherapy Prime</li>
+              <li>Thermage FLX</li>
+              <li>PicoSure Pro · GentleMax</li>
+              <li>VISIA · 시그니처 6탭</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Cormorant Garamond</strong> + Pretendard</span>
+              <a href="dermatology/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 Orthopedics -->
+        <article class="card card-ortho" data-cat="orthopedics" style="--card-accent:#1D56D8; --card-accent-dark:#123A9E; --card-soft:#E6EEFD; --card-dark:rgba(11,18,32,0.84);">
+          <a href="orthopedics/" class="thumb" aria-label="바로움정형외과의원 바로가기">
+            <img src="orthopedics/assets/img/hero-poster.jpg" alt="바로움정형외과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>정형외과</span>
+              <span class="num-badge">04</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">BAROUM ORTHOPEDICS</span>
+              <strong>바로움정형외과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#1D56D8 · Medical Cobalt</span>
+              <span>홍대입구역 8번 출구 · 정민석 대표원장</span>
+            </div>
+            <p class="card-desc">쿨 화이트와 비비드 코발트 블루의 스위스 메디컬·스포츠 무드. 이중 블루프린트 격자, 인체 관절 도해 연동 탭, EQ 01~06 사양 카드를 구현했습니다.</p>
+            <ul class="tags">
+              <li>3.0T Open-Bore MRI</li>
+              <li>GE LOGIQ · C-arm</li>
+              <li>Storz Duolith SD1</li>
+              <li>관절 도해 ↔ 6탭 연동</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Space Grotesk</strong> + Pretendard</span>
+              <a href="orthopedics/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="summary">
+      <div class="wrap">
+        <h2>과별 디자인 시스템 요약</h2>
+        <p>동일한 원페이지 설계 완성도를 유지하면서도 진료과목마다 완전히 다른 첫인상을 만들 수 있도록 컬러·서체·조형 언어를 분리했습니다.</p>
+        <div class="palette-row">
+          <a href="psychiatry/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#1A2520"></span>
+              <span style="background:#4E7262"></span>
+              <span style="background:#EAECE6"></span>
+              <span style="background:#F6F5EF"></span>
+            </div>
+            <strong>정신건강의학과 · 윤슬</strong>
+            <small>고요한 새벽숲 · 명조 · 24px 라운드</small>
+          </a>
+          <a href="dental/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0C2124"></span>
+              <span style="background:#0D7377"></span>
+              <span style="background:#E0F1F1"></span>
+              <span style="background:#FFFFFF"></span>
+            </div>
+            <strong>치과 · 온아</strong>
+            <small>클린 세라믹 · 지오메트릭 산세리프</small>
+          </a>
+          <a href="dermatology/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#211217"></span>
+              <span style="background:#8E4A5C"></span>
+              <span style="background:#C49B7A"></span>
+              <span style="background:#F9EFF2"></span>
+            </div>
+            <strong>피부과 · 담윤</strong>
+            <small>럭셔리 뷰티 아뜰리에 · 이탤릭 · 아치</small>
+          </a>
+          <a href="orthopedics/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0B1220"></span>
+              <span style="background:#1D56D8"></span>
+              <span style="background:#0EA5E9"></span>
+              <span style="background:#F0F4FA"></span>
+            </div>
+            <strong>정형외과 · 바로움</strong>
+            <small>스위스 스포츠 메디컬 · 4px 샤프</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>병·의원 맞춤형 반응형 원페이지 제작 포트폴리오</span>
+      <span>PC · Tablet · Mobile Responsive</span>
+    </div>
+  </footer>
+
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+    const countLabel = document.getElementById('countLabel');
+    const total = cards.length;
+
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        btns.forEach((b) => b.classList.toggle('active', b === btn));
+        let visible = 0;
+        cards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.cat === filter;
+          card.hidden = !match;
+          if (match) visible += 1;
+        });
+        countLabel.textContent = `${visible} / ${total} Clinics`;
+      });
+    });
+  </script>
+</body>
+</html>
