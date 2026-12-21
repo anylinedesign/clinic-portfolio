@@ -164,7 +164,7 @@
       "description": "예약부터 검사, 당일 결과 설명, 추적관리까지 네 단계로 진행합니다.",
       "totalTime": "PT2H30M",
       "step": [
-        { "@type": "HowToStep", "position": 1, "name": "예약", "text": "전화·네이버 예약·상담 신청으로 검진 일정을 잡고, 금식과 장 정결제 복용 방법을 문자로 안내받습니다.", "url": "https://www.ssbareun.co.kr/#flow" },
+        { "@type": "HowToStep", "position": 1, "name": "예약", "text": "전화·네이버 예약·카카오톡으로 검진 일정을 잡고, 금식과 장 정결제 복용 방법을 문자로 안내받습니다.", "url": "https://www.ssbareun.co.kr/#flow" },
         { "@type": "HowToStep", "position": 2, "name": "검사", "text": "문진과 계측 후 혈액·영상·내시경 검사를 순서대로 진행하며, 수면내시경 후에는 1인 회복 공간에서 회복합니다.", "url": "https://www.ssbareun.co.kr/#flow" },
         { "@type": "HowToStep", "position": 3, "name": "당일 결과설명", "text": "대표원장이 내시경 영상과 초음파 소견을 화면으로 함께 보며 설명하고, 조직검사·일부 혈액검사는 결과가 나오는 대로 다시 안내합니다.", "url": "https://www.ssbareun.co.kr/#flow" },
         { "@type": "HowToStep", "position": 4, "name": "추적관리", "text": "소견에 맞춰 다음 검사 시기를 정하고 기록을 남겨, 다음 검진과 만성질환 진료에 이어서 반영합니다.", "url": "https://www.ssbareun.co.kr/#flow" }
@@ -213,7 +213,7 @@
       </ul>
       <div class="nav-mobile-extra">
         <a href="tel:0264600700" class="btn btn-primary btn-block">전화 문의 02-6460-0700</a>
-        <a href="#consult" class="btn btn-outline btn-block">검진 상담 신청</a>
+        <a href="#consult" class="btn btn-outline btn-block">검진 예약·문의</a>
       </div>
     </nav>
     <div class="header-actions">
@@ -684,7 +684,7 @@
       <div><dt>구성</dt><dd>국가검진 · 바른 기본 · 바른 정밀 · 소화기 집중</dd></div>
       <div><dt>소요 시간</dt><dd>약 30분 – 2시간 30분</dd></div>
       <div><dt>결과 상담</dt><dd>당일 대표원장 설명 · 결과지 2주 이내</dd></div>
-      <div><dt>예약</dt><dd>전화·네이버 예약·상담 신청</dd></div>
+      <div><dt>예약</dt><dd>전화·네이버 예약·카카오톡</dd></div>
     </dl>
     <p class="modal-note">검진 프로그램별 항목은 아래 ‘검진 프로그램 비교’ 표에서 확인하실 수 있습니다.</p>
   </template>
@@ -740,7 +740,7 @@
       <li class="flow-step reveal">
         <span class="flow-no">STEP 01</span>
         <h3>예약</h3>
-        <p>전화·네이버 예약·상담 신청으로 일정을 잡으면 금식 시간과 장 정결제 복용법을 문자로 보내드립니다.</p>
+        <p>전화·네이버 예약·카카오톡으로 일정을 잡으면 금식 시간과 장 정결제 복용법을 문자로 보내드립니다.</p>
         <span class="flow-time">검사 1–7일 전</span>
       </li>
       <li class="flow-step reveal">
@@ -1006,7 +1006,7 @@
     <div class="sec-head reveal">
       <p class="sec-index"><span>10</span>FAQ</p>
       <h2 id="faqTitle">검사 전에<br>자주 묻는 질문</h2>
-      <p class="sec-desc">더 궁금하신 내용은 전화나 상담 신청으로 편하게 문의해 주세요.</p>
+      <p class="sec-desc">더 궁금하신 내용은 전화나 카카오톡으로 편하게 문의해 주세요.</p>
       <a href="tel:0264600700" class="btn btn-outline">02-6460-0700</a>
     </div>
     <div class="accordion reveal" data-accordion>
@@ -1128,12 +1128,12 @@
       </div>
     </div>
 
-    <!-- 빠른 상담 -->
+    <!-- 예약 및 문의 안내 -->
     <div class="consult reveal" id="consult">
       <div class="consult-intro">
-        <p class="sec-index sec-index--light"><span>12</span>Consult</p>
-        <h2 class="consult-title" id="consultTitle">빠른 상담 신청</h2>
-        <p>남겨주신 연락처로 진료일 기준 하루 이내에 연락드려 검진 구성과 예약 일정을 안내해 드립니다.</p>
+        <p class="sec-index sec-index--light"><span>12</span>Reservation</p>
+        <h2 class="consult-title" id="consultTitle">진료 · 검진 예약 안내</h2>
+        <p>수면 위·대장 내시경, 종합건강검진, 만성질환 진료는 전화 또는 온라인 채널로 간편하게 예약하실 수 있습니다.</p>
         <ul class="consult-points">
           <li>검진 항목 · 비용 안내</li>
           <li>내시경 준비 방법 안내</li>
@@ -1142,61 +1142,11 @@
         <a href="tel:0264600700" class="consult-tel">02-6460-0700</a>
       </div>
 
-      <div class="consult-box">
-        <form class="consult-form" id="consultForm" novalidate aria-labelledby="consultTitle">
-          <div class="field">
-            <label for="cfName">이름 <span class="req" aria-hidden="true">*</span></label>
-            <input type="text" id="cfName" name="name" autocomplete="name" required maxlength="20" placeholder="홍길동" aria-describedby="cfNameErr">
-            <p class="field-error" id="cfNameErr" role="alert"></p>
-          </div>
-          <div class="field">
-            <label for="cfPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
-            <input type="tel" id="cfPhone" name="phone" autocomplete="tel" inputmode="numeric" required maxlength="13" placeholder="010-0000-0000" aria-describedby="cfPhoneErr">
-            <p class="field-error" id="cfPhoneErr" role="alert"></p>
-          </div>
-          <div class="field field--full">
-            <label for="cfTopic">상담 분야</label>
-            <select id="cfTopic" name="topic">
-              <option value="수면 위·대장내시경">수면 위·대장내시경</option>
-              <option value="종합건강검진">종합건강검진</option>
-              <option value="국가건강검진">국가건강검진</option>
-              <option value="고혈압·당뇨·고지혈증">고혈압·당뇨·고지혈증</option>
-              <option value="갑상선·간">갑상선·간</option>
-              <option value="수액·예방접종">수액·예방접종</option>
-              <option value="기타 문의">기타 문의</option>
-            </select>
-          </div>
-          <fieldset class="field field--full">
-            <legend>연락 희망 시간</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="time" value="오전" checked><span>오전</span></label>
-              <label class="chip"><input type="radio" name="time" value="오후"><span>오후</span></label>
-              <label class="chip"><input type="radio" name="time" value="시간 무관"><span>시간 무관</span></label>
-            </div>
-          </fieldset>
-          <div class="field field--full">
-            <label for="cfMsg">문의 내용</label>
-            <textarea id="cfMsg" name="message" rows="3" maxlength="300" placeholder="증상이나 희망 검진 일정을 적어주세요." aria-describedby="cfMsgCount"></textarea>
-            <p class="field-hint" id="cfMsgCount"><span data-count>0</span> / 300</p>
-          </div>
-          <div class="field field--full">
-            <label class="agree">
-              <input type="checkbox" id="cfAgree" name="agree" required aria-describedby="cfAgreeErr">
-              <span>개인정보 수집·이용에 동의합니다. <span class="req" aria-hidden="true">*</span></span>
-            </label>
-            <button type="button" class="link-btn link-btn--sm" data-modal-target="privacyModal">내용 보기</button>
-            <p class="field-error" id="cfAgreeErr" role="alert"></p>
-          </div>
-          <button type="submit" class="btn btn-primary btn-lg btn-block field--full">상담 신청하기</button>
-        </form>
-
-        <div class="consult-done" id="consultDone" hidden tabindex="-1">
-          <span class="done-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-          <h3>상담 신청이 접수되었습니다</h3>
-          <p><strong id="consultDoneName"></strong>님, 진료일 기준 하루 이내에 <strong>02-6460-0700</strong>으로 연락드리겠습니다.</p>
-          <dl class="consult-summary" id="consultSummary"></dl>
-          <button type="button" class="btn btn-outline" id="consultReset">새로 작성하기</button>
-        </div>
+      <div class="consult-box" style="display:grid;gap:14px;align-content:center;">
+        <a href="tel:0264600700" class="btn btn-primary btn-lg btn-block">02-6460-0700 전화 예약</a>
+        <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="btn btn-outline btn-lg btn-block">네이버 예약하기</a>
+        <a href="https://pf.kakao.com/" target="_blank" rel="noopener" class="btn btn-outline btn-lg btn-block">카카오톡 문의</a>
+        <p style="margin:6px 0 0;font-size:13.5px;color:var(--ink-soft,#52655d);text-align:center;">평일 08:30–18:00 · 점심 13:00–14:00 · 토 08:30–13:00</p>
       </div>
     </div>
   </div>
@@ -1264,7 +1214,7 @@
     </button>
     <div class="modal-body" id="detailModalBody"></div>
     <div class="modal-foot">
-      <a href="#consult" class="btn btn-primary" data-modal-close>상담 신청하기</a>
+      <a href="#consult" class="btn btn-primary" data-modal-close>예약·문의 안내</a>
       <a href="tel:0264600700" class="btn btn-outline">02-6460-0700</a>
     </div>
   </div>
@@ -1355,7 +1305,7 @@
       <h3 class="modal-title" id="privacyModalTitle">개인정보 수집·이용 안내</h3>
       <dl class="modal-kv">
         <div><dt>수집 항목</dt><dd>이름, 연락처, 상담 분야, 연락 희망 시간, 문의 내용</dd></div>
-        <div><dt>이용 목적</dt><dd>상담 신청 확인, 검진·진료 예약 안내 연락</dd></div>
+        <div><dt>이용 목적</dt><dd>예약·문의 확인, 검진·진료 예약 안내 연락</dd></div>
         <div><dt>보유 기간</dt><dd>상담 완료 후 6개월 이내 파기 (관계 법령에 따라 보존이 필요한 경우 해당 기간)</dd></div>
         <div><dt>개인정보 보호책임자</dt><dd>대표원장 조은영 · 02-6460-0700</dd></div>
       </dl>

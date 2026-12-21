@@ -152,7 +152,7 @@
       "@type": "FAQPage",
       "@id": "https://www.yoonseulclinic.co.kr/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "초진도 예약해야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "충분한 진료 시간을 확보하기 위해 초진은 예약제로 운영합니다. 전화(02-520-0100), 네이버 예약, 카카오톡 채널, 홈페이지 빠른 상담 신청으로 예약하실 수 있으며, 당일 취소 자리가 있으면 바로 안내해 드립니다." } },
+        { "@type": "Question", "name": "초진도 예약해야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "충분한 진료 시간을 확보하기 위해 초진은 예약제로 운영합니다. 전화(02-520-0100), 네이버 예약, 카카오톡 채널, 카카오톡 채널으로 예약하실 수 있으며, 당일 취소 자리가 있으면 바로 안내해 드립니다." } },
         { "@type": "Question", "name": "진료시간과 야간진료는 어떻게 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "월·금요일은 09:30~19:30, 화·목요일은 야간진료로 09:30~20:30까지 진료합니다. 평일 점심시간은 13:00~14:00입니다. 토요일은 점심시간 없이 09:00~14:00까지 진료하며, 수요일·일요일·공휴일은 휴진합니다. 접수는 진료 종료 30분 전에 마감합니다." } },
         { "@type": "Question", "name": "첫 방문 때 검사는 얼마나 걸리나요?", "acceptedAnswer": { "@type": "Answer", "text": "초진 상담은 문진과 기본 설문을 포함해 약 40~60분 정도입니다. 검사는 HRV 약 5분, QEEG 약 30~40분, 주의력·인지기능 검사 각 30~40분, 종합심리검사는 2~3시간이 소요되며, 필요한 검사만 선별해 같은 날 또는 별도 예약으로 진행합니다." } },
         { "@type": "Question", "name": "rTMS·tDCS 치료는 아프거나 위험하지 않나요?", "acceptedAnswer": { "@type": "Answer", "text": "마취가 필요 없는 비침습적 치료로, rTMS는 두피를 가볍게 두드리는 느낌, tDCS는 약한 따끔거림 정도를 느끼실 수 있습니다. 일시적인 두통이나 두피 불편감이 있을 수 있으며, 경련 병력이나 체내 금속 삽입물 여부를 사전에 확인한 뒤 안전 기준에 맞춰 진행합니다." } },
@@ -211,7 +211,7 @@
           <ul class="nav-dropdown">
             <li><a href="#visit">진료시간 · 오시는 길</a></li>
             <li><button type="button" class="nav-dropdown-btn" data-open-dialog="feeDialog">비급여 진료비 안내</button></li>
-            <li><a href="#consult">빠른 상담 신청</a></li>
+            <li><a href="#consult">진료 예약·문의</a></li>
           </ul>
         </li>
       </ul>
@@ -534,7 +534,7 @@
             </div>
           </div>
           <p class="tabpanel-note" data-note="resistant" hidden>두 가지 이상의 항우울제를 충분한 기간 복용했는데도 호전이 더디다면 <strong>치료저항성 우울증</strong>을 의심해 볼 수 있습니다. 윤슬에서는 약물 조정과 함께 rTMS·tDCS 뇌자극 치료를 병행하는 방법을 함께 검토합니다.</p>
-          <a href="#consult" class="text-link" data-consult-topic="우울·무기력">우울·무기력 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="우울·무기력">우울·무기력 예약·문의 안내</a>
         </div>
 
         <div class="tabpanel" role="tabpanel" id="panel-anxiety" aria-labelledby="tab-anxiety" tabindex="0" hidden>
@@ -567,7 +567,7 @@
               </ul>
             </div>
           </div>
-          <a href="#consult" class="text-link" data-consult-topic="불안·공황">불안·공황 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="불안·공황">불안·공황 예약·문의 안내</a>
         </div>
 
         <div class="tabpanel" role="tabpanel" id="panel-sleep" aria-labelledby="tab-sleep" tabindex="0" hidden>
@@ -600,7 +600,7 @@
               </ul>
             </div>
           </div>
-          <a href="#consult" class="text-link" data-consult-topic="수면·불면">수면·불면 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="수면·불면">수면·불면 예약·문의 안내</a>
         </div>
 
         <div class="tabpanel" role="tabpanel" id="panel-stress" aria-labelledby="tab-stress" tabindex="0" hidden>
@@ -633,7 +633,7 @@
               </ul>
             </div>
           </div>
-          <a href="#consult" class="text-link" data-consult-topic="스트레스·번아웃">스트레스·번아웃 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="스트레스·번아웃">스트레스·번아웃 예약·문의 안내</a>
         </div>
 
         <div class="tabpanel" role="tabpanel" id="panel-adhd" aria-labelledby="tab-adhd" tabindex="0" hidden>
@@ -667,7 +667,7 @@
               </ul>
             </div>
           </div>
-          <a href="#consult" class="text-link" data-consult-topic="성인 ADHD">성인 ADHD 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="성인 ADHD">성인 ADHD 예약·문의 안내</a>
         </div>
 
         <div class="tabpanel" role="tabpanel" id="panel-cognition" aria-labelledby="tab-cognition" tabindex="0" hidden>
@@ -701,7 +701,7 @@
               </ul>
             </div>
           </div>
-          <a href="#consult" class="text-link" data-consult-topic="인지·기억력">인지·기억력 상담 신청하기</a>
+          <a href="#consult" class="text-link" data-consult-topic="인지·기억력">인지·기억력 예약·문의 안내</a>
         </div>
       </div>
     </div>
@@ -1084,7 +1084,7 @@
       <h2 id="sleepTitle">잠이 무너지면,<br>마음도 쉽게 흔들립니다.</h2>
       <p>불면과 스트레스는 우울·불안과 서로 깊이 맞물려 있습니다. 윤슬 수면·스트레스 클리닉은 집에서 받는 웨어러블 수면 평가와 자율신경 검사로 밤과 낮의 리듬을 함께 살피고, 약에만 기대지 않는 수면 회복을 돕습니다.</p>
       <div class="sleep-actions">
-        <a href="#consult" class="btn btn-light" data-consult-topic="수면·불면">수면 상담 신청</a>
+        <a href="#consult" class="btn btn-light" data-consult-topic="수면·불면">수면 진료 문의</a>
         <a href="#panel-sleep" class="btn btn-ghost-light" data-tab-link="sleep">수면 클리닉 자세히</a>
       </div>
     </div>
@@ -1185,7 +1185,7 @@
     <div class="faq-list reveal">
       <details class="faq-item" name="faq">
         <summary><span class="faq-q">Q</span>초진도 예약해야 하나요?</summary>
-        <div class="faq-a"><p>충분한 진료 시간을 확보하기 위해 초진은 예약제로 운영합니다. 전화(02-520-0100), 네이버 예약, 카카오톡 채널, 홈페이지 빠른 상담 신청으로 예약하실 수 있으며, 당일 취소 자리가 있으면 바로 안내해 드립니다.</p></div>
+        <div class="faq-a"><p>충분한 진료 시간을 확보하기 위해 초진은 예약제로 운영합니다. 전화(02-520-0100), 네이버 예약, 카카오톡 채널, 카카오톡 채널으로 예약하실 수 있으며, 당일 취소 자리가 있으면 바로 안내해 드립니다.</p></div>
       </details>
       <details class="faq-item" name="faq">
         <summary><span class="faq-q">Q</span>진료시간과 야간진료는 어떻게 되나요?</summary>
@@ -1307,91 +1307,19 @@
         </article>
       </div>
 
-      <!-- right column: consult form -->
-      <div class="consult reveal" id="consult">
-        <div class="consult-inner" id="consultFormWrap">
-          <p class="consult-kicker serif-accent">Quick Consultation</p>
-          <h3 class="consult-title">빠른 상담 신청</h3>
-          <p class="consult-desc">남겨 주신 연락처로 진료일 기준 하루 이내에 연락드려 예약을 도와드립니다.</p>
-
-          <form class="consult-form" id="consultForm" novalidate>
-            <div class="field">
-              <label for="cfName">성함 <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="cfName" name="name" autocomplete="name" required maxlength="20" aria-describedby="cfNameErr">
-              <p class="field-error" id="cfNameErr" role="alert"></p>
-            </div>
-            <div class="field">
-              <label for="cfPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
-              <input type="tel" id="cfPhone" name="phone" autocomplete="tel" inputmode="numeric" required maxlength="13" aria-describedby="cfPhoneHint cfPhoneErr">
-              <p class="field-hint" id="cfPhoneHint">숫자만 입력하셔도 됩니다. (010-0000-0000)</p>
-              <p class="field-error" id="cfPhoneErr" role="alert"></p>
-            </div>
-            <div class="field">
-              <label for="cfTopic">상담 희망 분야</label>
-              <div class="select-wrap">
-                <select id="cfTopic" name="topic">
-                  <option value="">선택해 주세요</option>
-                  <option value="우울·무기력">우울 · 무기력</option>
-                  <option value="불안·공황">불안 · 공황</option>
-                  <option value="수면·불면">수면 · 불면</option>
-                  <option value="스트레스·번아웃">스트레스 · 번아웃</option>
-                  <option value="성인 ADHD">성인 ADHD</option>
-                  <option value="인지·기억력">인지 · 기억력</option>
-                  <option value="rTMS·tDCS 치료">rTMS · tDCS 치료</option>
-                  <option value="검사 문의">검사 문의</option>
-                  <option value="기타">기타</option>
-                </select>
-              </div>
-            </div>
-            <fieldset class="field">
-              <legend>연락 희망 시간</legend>
-              <div class="chip-radios">
-                <label><input type="radio" name="time" value="오전" checked><span>오전</span></label>
-                <label><input type="radio" name="time" value="오후"><span>오후</span></label>
-                <label><input type="radio" name="time" value="저녁"><span>저녁 (화·목)</span></label>
-              </div>
-            </fieldset>
-            <div class="field">
-              <label for="cfMsg">남기실 말씀 <span class="optional">(선택)</span></label>
-              <textarea id="cfMsg" name="message" rows="3" maxlength="300" aria-describedby="cfMsgCount"></textarea>
-              <p class="field-hint field-hint--right" id="cfMsgCount"><span data-count>0</span> / 300</p>
-            </div>
-            <div class="field field--agree">
-              <label class="check">
-                <input type="checkbox" id="cfAgree" name="agree" required aria-describedby="cfAgreeErr">
-                <span>개인정보 수집·이용에 동의합니다. <span class="req" aria-hidden="true">*</span></span>
-              </label>
-              <details class="agree-detail">
-                <summary>내용 보기</summary>
-                <ul>
-                  <li>수집 항목: 성함, 연락처, 상담 희망 분야, 연락 희망 시간, 남기실 말씀</li>
-                  <li>이용 목적: 진료 예약 및 상담 연락</li>
-                  <li>보유 기간: 상담 완료 후 3개월 이내 파기</li>
-                  <li>동의를 거부하실 수 있으며, 이 경우 온라인 상담 신청이 제한됩니다.</li>
-                </ul>
-              </details>
-              <p class="field-error" id="cfAgreeErr" role="alert"></p>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block consult-submit">
-              <span class="consult-submit-label">상담 신청하기</span>
-            </button>
-          </form>
-          <p class="consult-crisis">자해·자살 생각 등 긴급한 도움이 필요하시면 <a href="tel:109">자살예방상담전화 109</a>, <a href="tel:15770199">정신건강위기상담 1577-0199</a> 또는 119로 바로 연락해 주세요. (24시간)</p>
-        </div>
-
-        <div class="consult-done" id="consultDone" hidden tabindex="-1">
-          <span class="consult-done-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><path d="M15 24.5l6 6 12-13"/></svg>
-          </span>
-          <p class="consult-kicker serif-accent">Thank you</p>
-          <h3 class="consult-title">상담 신청이 접수되었습니다</h3>
-          <p class="consult-desc"><strong id="consultDoneName"></strong>님, 마음을 내어 연락 주셔서 감사합니다.<br>진료일 기준 하루 이내에 <strong>02-520-0100</strong>으로 연락드리겠습니다.</p>
-          <dl class="consult-summary" id="consultSummary"></dl>
-          <p class="consult-done-note">급하신 경우 전화로 바로 예약하실 수 있습니다.</p>
-          <div class="consult-done-actions">
-            <a href="tel:025200100" class="btn btn-primary">전화로 바로 예약</a>
-            <button type="button" class="btn btn-outline" id="consultReset">새로 작성하기</button>
+      <!-- right column: reservation & contact channels -->
+      <div class="consult consult--channels reveal" id="consult">
+        <div class="consult-inner">
+          <p class="consult-kicker serif-accent">Reservation &amp; Contact</p>
+          <h3 class="consult-title">진료 예약 · 문의</h3>
+          <p class="consult-desc">편하신 방법으로 예약해 주시면 조용하고 여유로운 진료 시간을 안내해 드립니다.</p>
+          <div style="display:grid;gap:12px;margin:28px 0 22px;">
+            <a href="tel:025200100" class="btn btn-primary btn-block">02-520-0100 전화 예약</a>
+            <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="btn btn-outline btn-block">네이버 예약하기</a>
+            <a href="https://pf.kakao.com/" target="_blank" rel="noopener" class="btn btn-outline btn-block">카카오톡 문의</a>
           </div>
+          <p class="consult-desc" style="font-size:13.5px;margin:0;">월·금 09:30–19:30 · 화·목 09:30–20:30 · 토 09:00–14:00<br>점심시간 13:00–14:00 · 수요일·일요일·공휴일 휴진</p>
+          <p class="consult-crisis">자해·자살 생각 등 긴급한 도움이 필요하시면 <a href="tel:109">자살예방상담전화 109</a>, <a href="tel:15770199">정신건강위기상담 1577-0199</a> 또는 119로 바로 연락해 주세요. (24시간)</p>
         </div>
       </div>
     </div>
@@ -1503,7 +1431,7 @@
     <div class="detail-media"><img src="assets/img/logo-mark.png" alt="" id="detailDialogImg"></div>
     <div class="detail-content" id="detailDialogBody"><h3 id="detailDialogTitle">검사 · 치료 안내</h3></div>
     <div class="detail-foot">
-      <a href="#consult" class="btn btn-primary" data-close-dialog data-detail-consult>이 검사·치료 상담 신청</a>
+      <a href="#consult" class="btn btn-primary" data-close-dialog data-detail-consult>이 검사·치료 예약·문의</a>
       <a href="tel:025200100" class="btn btn-outline">02-520-0100</a>
     </div>
   </div>
@@ -1576,7 +1504,7 @@
     <div class="policy">
       <p>윤슬 정신건강의학과의원(이하 ‘의원’)은 「개인정보 보호법」과 「의료법」에 따라 이용자의 개인정보를 보호하고 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
       <h3>1. 수집하는 개인정보 항목</h3>
-      <p>온라인 상담 신청 시 성함, 연락처, 상담 희망 분야, 연락 희망 시간, 남기실 말씀을 수집합니다.</p>
+      <p>온라인 예약·문의 시 성함, 연락처, 상담 희망 분야, 연락 희망 시간, 남기실 말씀을 수집합니다.</p>
       <h3>2. 개인정보의 이용 목적</h3>
       <p>진료 예약 안내 및 상담 연락 외의 목적으로 이용하지 않습니다.</p>
       <h3>3. 보유 및 이용 기간</h3>

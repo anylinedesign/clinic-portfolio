@@ -219,7 +219,7 @@
           <ul class="nav-dropdown">
             <li><a href="#visit">진료시간 · 오시는 길</a></li>
             <li><button type="button" class="nav-dropdown-btn" data-open-dialog="feeDialog">비급여 진료비 안내</button></li>
-            <li><a href="#consult">빠른 상담 신청</a></li>
+            <li><a href="#consult">진료 예약·문의</a></li>
           </ul>
         </li>
       </ul>
@@ -558,7 +558,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-lifting" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="리프팅 · 탄력">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="리프팅 · 탄력">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -585,7 +585,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-pigment" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="색소 · 기미">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="색소 · 기미">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -612,7 +612,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-scar" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="모공 · 흉터">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="모공 · 흉터">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -639,7 +639,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-injectable" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="보톡스 · 필러">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="보톡스 · 필러">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -666,7 +666,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-hairremoval" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="레이저 제모">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="레이저 제모">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -693,7 +693,7 @@
           </dl>
           <div class="program-actions">
             <button type="button" class="btn btn-outline" data-detail="treat-medical" aria-haspopup="dialog">프로그램 자세히 보기</button>
-            <a href="#consult" class="text-link" data-topic="피부질환 · 진정">이 프로그램 상담 신청</a>
+            <a href="#consult" class="text-link" data-topic="피부질환 · 진정">이 프로그램 예약·문의</a>
           </div>
         </div>
       </div>
@@ -1025,78 +1025,19 @@
         </article>
       </div>
 
-      <!-- consult form -->
+      <!-- reservation & contact card -->
       <article class="consult-card reveal" id="consult" aria-labelledby="consultTitle">
         <div class="consult-head">
-          <p class="consult-kicker serif-italic">Quick Consultation</p>
-          <h3 id="consultTitle">빠른 상담 신청</h3>
-          <p>남겨 주신 연락처로 진료일 기준 하루 안에 연락드립니다. 급하신 경우 전화로 문의해 주세요.</p>
+          <p class="consult-kicker serif-italic">Reservation &amp; Contact</p>
+          <h3 id="consultTitle">진료 예약 · 문의</h3>
+          <p>전문의 1:1 상담 및 시술 예약은 전화, 네이버 예약, 카카오톡 채널로 편하게 진행하실 수 있습니다.</p>
         </div>
-
-        <form class="consult-form" id="consultForm" novalidate>
-          <div class="form-row">
-            <label for="cName">성함 <span class="req" aria-hidden="true">*</span></label>
-            <input type="text" id="cName" name="name" autocomplete="name" required maxlength="20" placeholder="성함을 입력해 주세요" aria-describedby="cNameErr">
-            <p class="form-error" id="cNameErr" role="alert"></p>
-          </div>
-          <div class="form-row">
-            <label for="cPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
-            <input type="tel" id="cPhone" name="phone" autocomplete="tel" inputmode="numeric" required maxlength="13" placeholder="010-0000-0000" aria-describedby="cPhoneErr">
-            <p class="form-error" id="cPhoneErr" role="alert"></p>
-          </div>
-          <div class="form-row">
-            <label for="cTopic">관심 분야 <span class="req" aria-hidden="true">*</span></label>
-            <select id="cTopic" name="topic" required aria-describedby="cTopicErr">
-              <option value="">선택해 주세요</option>
-              <option>리프팅 · 탄력</option>
-              <option>색소 · 기미</option>
-              <option>모공 · 흉터</option>
-              <option>보톡스 · 필러</option>
-              <option>레이저 제모</option>
-              <option>피부질환 · 진정</option>
-              <option>VISIA 정밀진단 · 종합 상담</option>
-            </select>
-            <p class="form-error" id="cTopicErr" role="alert"></p>
-          </div>
-          <div class="form-row form-row--split">
-            <div>
-              <label for="cDate">희망 날짜</label>
-              <input type="date" id="cDate" name="date">
-            </div>
-            <div>
-              <label for="cTime">희망 시간대</label>
-              <select id="cTime" name="time">
-                <option value="">상관없음</option>
-                <option>오전 (10:00–13:00)</option>
-                <option>오후 (14:00–17:00)</option>
-                <option>저녁 (17:00 이후)</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row">
-            <label for="cMsg">상담 내용</label>
-            <textarea id="cMsg" name="message" rows="3" maxlength="500" placeholder="고민 부위나 이전 시술 경험을 적어 주시면 상담에 도움이 됩니다"></textarea>
-          </div>
-          <div class="form-row form-row--check">
-            <label class="check">
-              <input type="checkbox" id="cAgree" name="agree" required aria-describedby="cAgreeErr">
-              <span class="check-box" aria-hidden="true"></span>
-              <span>개인정보 수집·이용에 동의합니다. <button type="button" class="inline-link" data-open-dialog="privacyDialog">내용 보기</button></span>
-            </label>
-            <p class="form-error" id="cAgreeErr" role="alert"></p>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">상담 신청하기</button>
-        </form>
-
-        <div class="consult-done" id="consultDone" hidden tabindex="-1">
-          <span class="consult-done-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><path d="M15.5 24.5l6 6 11-12"/></svg>
-          </span>
-          <h4>상담 신청이 접수되었습니다</h4>
-          <dl class="consult-summary" id="consultSummary"></dl>
-          <p>진료일 기준 하루 안에 담윤피부과의원 대표번호(02-6420-0300)로 연락드립니다.</p>
-          <button type="button" class="btn btn-outline btn-small" id="consultReset">새로 작성하기</button>
+        <div style="display:grid;gap:12px;margin-top:28px;">
+          <a href="tel:0264200300" class="btn btn-primary btn-block">02-6420-0300 전화 예약</a>
+          <a href="https://booking.naver.com/booking/13/bizes/damyoon" target="_blank" rel="noopener" class="btn btn-outline btn-block">네이버 예약하기</a>
+          <a href="https://pf.kakao.com/_damyoon" target="_blank" rel="noopener" class="btn btn-outline btn-block">카카오톡 문의</a>
         </div>
+        <p style="margin-top:20px;font-size:13.5px;line-height:1.7;color:var(--ink-soft,#6b555d);">평일 10:00–19:00 · 화·금 20:30 야간 · 토 10:00–15:00<br>점심시간 13:00–14:00 · 일요일·공휴일 휴진</p>
       </article>
     </div>
   </div>
@@ -1478,9 +1419,9 @@
     <p class="modal-intro">담윤피부과의원(이하 ‘의원’)은 「개인정보 보호법」 및 「의료법」에 따라 이용자의 개인정보를 보호하고, 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
     <div class="doc-body">
       <h3>1. 수집하는 개인정보 항목</h3>
-      <p>빠른 상담 신청 시 성함, 연락처, 관심 분야, 희망 날짜·시간대, 상담 내용을 수집합니다.</p>
+      <p>진료 예약·문의 시 성함, 연락처, 관심 분야, 희망 날짜·시간대, 상담 내용을 수집합니다.</p>
       <h3>2. 수집·이용 목적</h3>
-      <p>상담 신청 확인 및 연락, 진료 예약 안내에 한하여 이용하며, 목적 외의 용도로는 이용하지 않습니다.</p>
+      <p>예약·문의 확인 및 연락, 진료 예약 안내에 한하여 이용하며, 목적 외의 용도로는 이용하지 않습니다.</p>
       <h3>3. 보유 및 이용 기간</h3>
       <p>상담 완료 후 1년간 보관한 뒤 지체 없이 파기합니다. 진료가 이루어진 경우 진료기록은 「의료법」에서 정한 기간 동안 보존합니다.</p>
       <h3>4. 동의 거부 권리</h3>
