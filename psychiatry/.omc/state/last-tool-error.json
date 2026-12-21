@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"mkdir -p C:/Users/jeonj/ego/yoonseul-qa && cd C:/Users/jeonj/ego/yoonseul-qa && ego-browser nodejs <<'EOF'\\nconst task = await createTaskSpace(\\\"yoonseul qa\\\");\\nconst page = task.page(\\\"p...",
-  "error": "Exit code 1\nPageNavigationTimeoutError: page.goto timed out after 15000ms waiting for load; navigation committed. Continue on this Page; call page.waitForLoadState(\"load\") if that lifecycle state is still required. [timing: setup 3ms (lock/session 2ms), commit 433ms, load 14570ms]\r\n    at navigationTimeout (file:///C:/Program%20Files/Citro%20Labs/ego%20lite/Application/0.6.5.39/[eval1]:18262:12)\r\n    at navigateInPage (file:///C:/Program%20Files/Citro%20Labs/ego%20lite/Application/0.6.5.39/[eval...",
-  "timestamp": "2026-12-21T04:49:28.363Z",
-  "retry_count": 1
-}
