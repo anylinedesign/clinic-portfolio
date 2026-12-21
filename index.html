@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>병·의원 원페이지 포트폴리오 | 진료과목별 홈페이지 제작 사례</title>
-  <meta name="description" content="정신건강의학과·치과·피부과·정형외과 등 진료과목별 브랜드 컬러와 공간 무드, 장비·진료 구성을 반영한 반응형 원페이지 병원 홈페이지 포트폴리오입니다." />
+  <meta name="description" content="정신건강의학과·치과·피부과·정형외과·통증의학과·이비인후과·내과·소아청소년과 등 진료과목별 브랜드 컬러와 공간 무드, 장비·진료 구성을 반영한 반응형 원페이지 병원 홈페이지 포트폴리오입니다." />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Serif+KR:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Fredoka:wght@500;600&family=Inter:wght@500;700&family=Noto+Serif+KR:wght@500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
   <style>
     :root {
       --bg: #F6F7F9;
@@ -373,6 +373,10 @@
     .card-dental .thumb-title .en { font-family: "Plus Jakarta Sans", var(--font); }
     .card-derm .thumb-title .en { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 18px; letter-spacing: 0.02em; text-transform: none; }
     .card-ortho .thumb-title .en { font-family: "Space Grotesk", sans-serif; letter-spacing: 0.14em; }
+    .card-pain .thumb-title .en { font-family: "Outfit", sans-serif; letter-spacing: 0.11em; }
+    .card-ent .thumb-title .en { font-family: "DM Sans", sans-serif; letter-spacing: 0.08em; }
+    .card-internal .thumb-title .en { font-family: "Inter", sans-serif; letter-spacing: 0.1em; }
+    .card-ped .thumb-title .en { font-family: "Fredoka", sans-serif; letter-spacing: 0.04em; text-transform: none; font-size: 14px; }
 
     /* Palette summary strip */
     .summary {
@@ -460,6 +464,10 @@
         <a href="dental/">치과</a>
         <a href="dermatology/">피부과</a>
         <a href="orthopedics/">정형외과</a>
+        <a href="pain/">통증의학과</a>
+        <a href="ent/">이비인후과</a>
+        <a href="internal/">내과</a>
+        <a href="pediatrics/">소아청소년과</a>
       </nav>
     </div>
   </header>
@@ -469,7 +477,7 @@
       <div class="wrap">
         <p class="eyebrow">Medical One-Page Archive</p>
         <h1>진료과목의 분위기와 신뢰를 담은<br />원페이지 병원 홈페이지</h1>
-        <p>정신건강의학과·치과·피부과·정형외과 각 과의 성격에 맞춰 프라이머리 컬러, 서체, 공간 이미지, 장비 라인업, 진료 동선을 독립된 브랜드로 설계한 반응형 원페이지 제작 사례입니다.</p>
+        <p>8개 진료과목 각각의 성격에 맞춰 프라이머리 컬러, 서체, 공간 이미지, 장비 라인업, 진료 동선을 독립된 브랜드로 설계한 반응형 원페이지 제작 사례입니다.</p>
       </div>
     </section>
 
@@ -481,8 +489,12 @@
           <button class="filter-btn" type="button" data-filter="dental">치과</button>
           <button class="filter-btn" type="button" data-filter="dermatology">피부과</button>
           <button class="filter-btn" type="button" data-filter="orthopedics">정형외과</button>
+          <button class="filter-btn" type="button" data-filter="pain">통증의학과</button>
+          <button class="filter-btn" type="button" data-filter="ent">이비인후과</button>
+          <button class="filter-btn" type="button" data-filter="internal">내과</button>
+          <button class="filter-btn" type="button" data-filter="pediatrics">소아청소년과</button>
         </div>
-        <span class="count-label" id="countLabel">4 / 4 Clinics</span>
+        <span class="count-label" id="countLabel">8 / 8 Clinics</span>
       </div>
 
       <div class="grid">
@@ -617,6 +629,138 @@
             </div>
           </div>
         </article>
+
+        <!-- 05 Pain -->
+        <article class="card card-pain" data-cat="pain" style="--card-accent:#C45A2D; --card-accent-dark:#9A401B; --card-soft:#FCECE4; --card-dark:rgba(35,22,17,0.84);">
+          <a href="pain/" class="thumb" aria-label="다움통증의학과의원 바로가기">
+            <img src="pain/assets/img/hero-poster.jpg" alt="다움통증의학과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>통증의학과</span>
+              <span class="num-badge">05</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">DAOUM PAIN CLINIC</span>
+              <strong>다움통증의학과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#C45A2D · Terracotta Amber</span>
+              <span>여의도역 5번 출구 · 이현우 대표원장</span>
+            </div>
+            <p class="card-desc">월넛 우드와 번트 테라코타의 따뜻한 회복 무드. 야간·토요일 진료, 영상 유도 신경차단술·체외충격파·1:1 도수치료를 직관적인 단계로 정리했습니다.</p>
+            <ul class="tags">
+              <li>C-arm 영상투시장치</li>
+              <li>근골격 초음파</li>
+              <li>체외충격파 · 고주파</li>
+              <li>무중력 감압 · 3D 체형분석</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Outfit</strong> + Pretendard</span>
+              <a href="pain/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06 ENT -->
+        <article class="card card-ent" data-cat="ent" style="--card-accent:#0284C7; --card-accent-dark:#0369A1; --card-soft:#E0F2FE; --card-dark:rgba(10,32,48,0.82);">
+          <a href="ent/" class="thumb" aria-label="맑은숨이비인후과의원 바로가기">
+            <img src="ent/assets/img/hero-poster.jpg" alt="맑은숨이비인후과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>이비인후과</span>
+              <span class="num-badge">06</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">Malgeunsum ENT Clinic</span>
+              <strong>맑은숨이비인후과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#0284C7 · Cerulean Sky</span>
+              <span>광화문역 2번 출구 · 한지훈 대표원장</span>
+            </div>
+            <p class="card-desc">맑은 공기감이 느껴지는 세룰리안 스카이 &amp; 화이트 무드. 비염·축농증·어지럼증·이명·코골이를 내시경과 저선량 부비동 CT 중심으로 안내합니다.</p>
+            <ul class="tags">
+              <li>전자 비내시경</li>
+              <li>저선량 부비동 3D CT</li>
+              <li>방음 청력검사 부스</li>
+              <li>VNG 안진 · 후두 스트로보</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>DM Sans</strong> + Pretendard</span>
+              <a href="ent/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07 Internal -->
+        <article class="card card-internal" data-cat="internal" style="--card-accent:#047857; --card-accent-dark:#065F46; --card-soft:#E2F3EC; --card-dark:rgba(10,32,24,0.84);">
+          <a href="internal/" class="thumb" aria-label="성수바른내과의원 바로가기">
+            <img src="internal/assets/img/hero-poster.jpg" alt="성수바른내과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>내과</span>
+              <span class="num-badge">07</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">SEONGSU BARUN INTERNAL</span>
+              <strong>성수바른내과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#047857 · Evergreen Emerald</span>
+              <span>성수역 4번 출구 · 조은영 대표원장</span>
+            </div>
+            <p class="card-desc">정갈한 에버그린 에메랄드와 밝은 석재·식재의 신뢰감 있는 주치의 무드. 수면 위·대장 내시경, AI 용종 검출 보조, 1인 회복실 동선을 명쾌하게 구성했습니다.</p>
+            <ul class="tags">
+              <li>고화질 위·대장 내시경</li>
+              <li>AI 용종 검출 보조</li>
+              <li>복부·갑상선 초음파</li>
+              <li>DEXA · 1인 회복 베드</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Inter</strong> + Pretendard</span>
+              <a href="internal/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08 Pediatrics -->
+        <article class="card card-ped" data-cat="pediatrics" style="--card-accent:#C26A07; --card-accent-dark:#9A5205; --card-soft:#FEF1D6; --card-dark:rgba(43,32,18,0.82);">
+          <a href="pediatrics/" class="thumb" aria-label="해뜰소아청소년과의원 바로가기">
+            <img src="pediatrics/assets/img/hero-poster.jpg" alt="해뜰소아청소년과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>소아청소년과</span>
+              <span class="num-badge">08</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">Haetteul Pediatrics Clinic</span>
+              <strong>해뜰소아청소년과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#C26A07 · Warm Honey Amber</span>
+              <span>송파 위례광장로 · 김수진 대표원장</span>
+            </div>
+            <p class="card-desc">아침 햇살이 머무는 허니 앰버와 자작나무 아치·민트 포인트의 다정한 가족 무드. 호흡기·검진 분리 동선, 수유실·놀이 공간, 일요 열린진료를 담았습니다.</p>
+            <ul class="tags">
+              <li>호흡기·검진 분리 동선</li>
+              <li>성장·골연령 검사</li>
+              <li>예방접종 · 영유아검진</li>
+              <li>수유실 · 수액 회복 케어</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Fredoka</strong> + Pretendard</span>
+              <a href="pediatrics/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -664,6 +808,46 @@
             </div>
             <strong>정형외과 · 바로움</strong>
             <small>스위스 스포츠 메디컬 · 4px 샤프</small>
+          </a>
+          <a href="pain/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#231611"></span>
+              <span style="background:#C45A2D"></span>
+              <span style="background:#FCECE4"></span>
+              <span style="background:#FFFCFA"></span>
+            </div>
+            <strong>통증의학과 · 다움</strong>
+            <small>월넛 테라코타 · 회복 라운드 16px</small>
+          </a>
+          <a href="ent/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0A2030"></span>
+              <span style="background:#0284C7"></span>
+              <span style="background:#E0F2FE"></span>
+              <span style="background:#F9FCFF"></span>
+            </div>
+            <strong>이비인후과 · 맑은숨</strong>
+            <small>세룰리안 스카이 · DM Sans · 20px</small>
+          </a>
+          <a href="internal/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0A2018"></span>
+              <span style="background:#047857"></span>
+              <span style="background:#E2F3EC"></span>
+              <span style="background:#FFFFFF"></span>
+            </div>
+            <strong>내과 · 성수바른</strong>
+            <small>에버그린 에메랄드 · Inter · 10px</small>
+          </a>
+          <a href="pediatrics/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#2B2012"></span>
+              <span style="background:#C26A07"></span>
+              <span style="background:#F59E0B"></span>
+              <span style="background:#0F9D76"></span>
+            </div>
+            <strong>소아청소년과 · 해뜰</strong>
+            <small>허니 앰버 · 자작나무 아치 · 28px</small>
           </a>
         </div>
       </div>
