@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Fredoka:wght@500;600&family=Inter:wght@500;700&family=Noto+Serif+KR:wght@500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Fredoka:wght@500;600&family=Inter:wght@500;700&family=Noto+Serif+KR:wght@500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@600;700&family=Lora:ital,wght@1,500&family=IBM+Plex+Sans+KR:wght@500;600&family=Bodoni+Moda:ital,wght@1,500&family=Gowun+Batang:wght@700&family=Nunito:wght@700;800&family=Sora:wght@500;600&display=swap" />
   <style>
     :root {
       --bg: #F6F7F9;
@@ -64,6 +64,8 @@
       font-size: 16px;
       font-weight: 700;
       letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .brand-dot {
       width: 10px;
@@ -74,15 +76,23 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
+      gap: 4px;
+      min-width: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+      mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+      padding-right: 32px;
     }
+    .nav-links::-webkit-scrollbar { display: none; }
     .nav-links a {
       font-size: 13px;
       font-weight: 600;
       color: var(--ink-soft);
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
       transition: background .2s ease, color .2s ease;
     }
     .nav-links a:hover {
@@ -377,6 +387,13 @@
     .card-ent .thumb-title .en { font-family: "DM Sans", sans-serif; letter-spacing: 0.08em; }
     .card-internal .thumb-title .en { font-family: "Inter", sans-serif; letter-spacing: 0.1em; }
     .card-ped .thumb-title .en { font-family: "Fredoka", sans-serif; letter-spacing: 0.04em; text-transform: none; font-size: 14px; }
+    .card-eye .thumb-title .en { font-family: "Manrope", sans-serif; letter-spacing: 0.14em; }
+    .card-obgyn .thumb-title .en { font-family: "Lora", serif; font-style: italic; letter-spacing: 0.02em; text-transform: none; font-size: 16px; }
+    .card-uro .thumb-title .en { font-family: "IBM Plex Sans KR", sans-serif; letter-spacing: 0.12em; }
+    .card-plastic .thumb-title .en { font-family: "Bodoni Moda", serif; font-style: italic; letter-spacing: 0.02em; text-transform: none; font-size: 18px; }
+    .card-kmed .thumb-title .en { font-family: "Gowun Batang", serif; letter-spacing: 0.08em; }
+    .card-family .thumb-title .en { font-family: "Nunito", sans-serif; letter-spacing: 0.04em; text-transform: none; font-size: 15px; }
+    .card-neuro .thumb-title .en { font-family: "Sora", sans-serif; letter-spacing: 0.14em; }
 
     /* Palette summary strip */
     .summary {
@@ -468,6 +485,13 @@
         <a href="ent/">이비인후과</a>
         <a href="internal/">내과</a>
         <a href="pediatrics/">소아청소년과</a>
+        <a href="ophthalmology/">안과</a>
+        <a href="obgyn/">산부인과</a>
+        <a href="urology/">비뇨의학과</a>
+        <a href="plastic/">성형외과</a>
+        <a href="korean-medicine/">한의원</a>
+        <a href="family/">가정의학과</a>
+        <a href="neurology/">신경과</a>
       </nav>
     </div>
   </header>
@@ -477,7 +501,7 @@
       <div class="wrap">
         <p class="eyebrow">Medical One-Page Archive</p>
         <h1>진료과목의 분위기와 신뢰를 담은<br />원페이지 병원 홈페이지</h1>
-        <p>8개 진료과목 각각의 성격에 맞춰 프라이머리 컬러, 서체, 공간 이미지, 장비 라인업, 진료 동선을 독립된 브랜드로 설계한 반응형 원페이지 제작 사례입니다.</p>
+        <p>15개 진료과목 각각의 성격에 맞춰 프라이머리 컬러, 서체, 공간 이미지, 장비 라인업, 진료 동선을 독립된 브랜드로 설계한 반응형 원페이지 제작 사례입니다.</p>
       </div>
     </section>
 
@@ -493,8 +517,15 @@
           <button class="filter-btn" type="button" data-filter="ent">이비인후과</button>
           <button class="filter-btn" type="button" data-filter="internal">내과</button>
           <button class="filter-btn" type="button" data-filter="pediatrics">소아청소년과</button>
+          <button class="filter-btn" type="button" data-filter="ophthalmology">안과</button>
+          <button class="filter-btn" type="button" data-filter="obgyn">산부인과</button>
+          <button class="filter-btn" type="button" data-filter="urology">비뇨의학과</button>
+          <button class="filter-btn" type="button" data-filter="plastic">성형외과</button>
+          <button class="filter-btn" type="button" data-filter="korean-medicine">한의원</button>
+          <button class="filter-btn" type="button" data-filter="family">가정의학과</button>
+          <button class="filter-btn" type="button" data-filter="neurology">신경과</button>
         </div>
-        <span class="count-label" id="countLabel">8 / 8 Clinics</span>
+        <span class="count-label" id="countLabel">15 / 15 Clinics</span>
       </div>
 
       <div class="grid">
@@ -761,6 +792,236 @@
             </div>
           </div>
         </article>
+        <!-- 09 안과 -->
+        <article class="card card-eye" data-cat="ophthalmology" style="--card-accent:#4338CA; --card-accent-dark:#312E81; --card-soft:#EEEDFF; --card-dark:rgba(15,13,46,0.84);">
+          <a href="ophthalmology/" class="thumb" aria-label="맑은결안과의원 바로가기">
+            <img src="ophthalmology/assets/img/hero-poster.jpg" alt="맑은결안과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>안과</span>
+              <span class="num-badge">09</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">MALGEUNGYEOL EYE CLINIC</span>
+              <strong>맑은결안과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#4338CA · Deep Indigo</span>
+              <span>강남역 10번 출구 · 한서윤 대표원장</span>
+            </div>
+            <p class="card-desc">렌즈처럼 투명한 크리스프 화이트와 딥 인디고·바이올렛의 'Clear Vision' 무드. OCT·안저카메라 정밀 측정과 시력 단계 인터랙션으로 검사 과정을 보여줍니다.</p>
+            <ul class="tags">
+              <li>백내장 · 노안 교정</li>
+              <li>라식 · 라섹 · 스마일</li>
+              <li>녹내장 · 망막 검진</li>
+              <li>OCT · 각막지형도</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Manrope</strong> + Pretendard</span>
+              <a href="ophthalmology/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 산부인과 -->
+        <article class="card card-obgyn" data-cat="obgyn" style="--card-accent:#B04A43; --card-accent-dark:#8F3A34; --card-soft:#FBE3DA; --card-dark:rgba(46,36,34,0.82);">
+          <a href="obgyn/" class="thumb" aria-label="다온여성의원 바로가기">
+            <img src="obgyn/assets/img/hero-poster.jpg" alt="다온여성의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>산부인과</span>
+              <span class="num-badge">10</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">DAON WOMEN'S CLINIC</span>
+              <strong>다온여성의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#B04A43 · Blush Coral</span>
+              <span>판교역 2번 출구 · 한서윤 대표원장</span>
+            </div>
+            <p class="card-desc">블러시 코랄과 크림·웜 토프의 'Gentle Bloom' 무드. 산전 진찰부터 갱년기까지 여성의 생애 주기를 타임라인으로 정리하고 여의사 진료를 강조했습니다.</p>
+            <ul class="tags">
+              <li>산전 진찰 · 임신 관리</li>
+              <li>자궁경부암 · 초음파 검진</li>
+              <li>난임 · 갱년기 클리닉</li>
+              <li>4D 초음파 · HPV 접종</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Lora</strong> + Pretendard</span>
+              <a href="obgyn/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11 비뇨의학과 -->
+        <article class="card card-uro" data-cat="urology" style="--card-accent:#2D6A75; --card-accent-dark:#235762; --card-soft:#E3EEF0; --card-dark:rgba(11,21,33,0.86);">
+          <a href="urology/" class="thumb" aria-label="한결비뇨의학과의원 바로가기">
+            <img src="urology/assets/img/hero-poster.jpg" alt="한결비뇨의학과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>비뇨의학과</span>
+              <span class="num-badge">11</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">HANGYEOL UROLOGY</span>
+              <strong>한결비뇨의학과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#2D6A75 · Slate Steel Teal</span>
+              <span>을지로3가역 도보 3분 · 한도윤 대표원장</span>
+            </div>
+            <p class="card-desc">슬레이트 네이비와 스틸 틸의 절제된 'Discreet Precision' 무드. 이름 대신 번호로 부르는 프라이버시 동선과 익명 자가체크로 방문 부담을 낮췄습니다.</p>
+            <ul class="tags">
+              <li>전립선 · 과민성방광</li>
+              <li>요로결석 체외충격파</li>
+              <li>남성 갱년기 · 정관수술</li>
+              <li>프라이버시 동선</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>IBM Plex Sans KR</strong> + Pretendard</span>
+              <a href="urology/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12 성형외과 -->
+        <article class="card card-plastic" data-cat="plastic" style="--card-accent:#7A5F2E; --card-accent-dark:#5C4620; --card-soft:#F3EEE6; --card-dark:rgba(14,13,12,0.86);">
+          <a href="plastic/" class="thumb" aria-label="라벨르성형외과의원 바로가기">
+            <img src="plastic/assets/img/hero-poster.jpg" alt="라벨르성형외과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>성형외과</span>
+              <span class="num-badge">12</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">La Belle Atelier</span>
+              <strong>라벨르성형외과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#7A5F2E · Noir & Champagne Gold</span>
+              <span>압구정역 3번 출구 · 윤재현 대표원장</span>
+            </div>
+            <p class="card-desc">딥 블랙과 샴페인 골드의 하이패션 에디토리얼 'Atelier Noir' 무드. 3D CT 진단부터 회복 관찰까지 일곱 단계 안전 프로토콜을 스텝으로 보여줍니다.</p>
+            <ul class="tags">
+              <li>눈 · 코 성형</li>
+              <li>안면윤곽 · 리프팅</li>
+              <li>3D CT · 마취과 협진</li>
+              <li>7단계 안전 프로토콜</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Bodoni Moda</strong> + Pretendard</span>
+              <a href="plastic/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13 한의원 -->
+        <article class="card card-kmed" data-cat="korean-medicine" style="--card-accent:#B33A1C; --card-accent-dark:#94301A; --card-soft:#F1DCD2; --card-dark:rgba(30,28,25,0.84);">
+          <a href="korean-medicine/" class="thumb" aria-label="소담한의원 바로가기">
+            <img src="korean-medicine/assets/img/hero-poster.jpg" alt="소담한의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>한의원</span>
+              <span class="num-badge">13</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">SODAM KOREAN MEDICINE</span>
+              <strong>소담한의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#B33A1C · Juchil Vermilion</span>
+              <span>안국역 2번 출구 · 윤서진 대표원장</span>
+            </div>
+            <p class="card-desc">한지 베이지와 먹, 주칠 낙관의 '한지와 먹' 무드. 세로쓰기 장식과 여백 많은 동양화 구성으로 사상체질과 원내 탕전 과정을 소개합니다.</p>
+            <ul class="tags">
+              <li>침 · 약침 · 추나요법</li>
+              <li>첩약 · 원내 탕전실</li>
+              <li>교통사고 한방치료</li>
+              <li>사상체질 진단</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Gowun Batang</strong> + Pretendard</span>
+              <a href="korean-medicine/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14 가정의학과 -->
+        <article class="card card-family" data-cat="family" style="--card-accent:#4B5E2A; --card-accent-dark:#33421C; --card-soft:#E5E8D0; --card-dark:rgba(38,42,28,0.84);">
+          <a href="family/" class="thumb" aria-label="우리동네가정의학과의원 바로가기">
+            <img src="family/assets/img/hero-poster.jpg" alt="우리동네가정의학과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>가정의학과</span>
+              <span class="num-badge">14</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">Neighborhood Home Doctor</span>
+              <strong>우리동네가정의학과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#4B5E2A · Olive Moss</span>
+              <span>망원역 2번 출구 · 윤하경 대표원장</span>
+            </div>
+            <p class="card-desc">올리브·모스 그린과 오트밀, 머스터드 포인트의 동네 사랑방 무드. 아이부터 어르신까지 가족 구성원별 건강 관리 카드로 주치의 진료를 풀어냈습니다.</p>
+            <ul class="tags">
+              <li>온 가족 주치의</li>
+              <li>고혈압 · 당뇨 관리</li>
+              <li>성인 예방접종</li>
+              <li>금연 · 생활습관 클리닉</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Nunito</strong> + Pretendard</span>
+              <a href="family/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15 신경과 -->
+        <article class="card card-neuro" data-cat="neurology" style="--card-accent:#0E7490; --card-accent-dark:#155E75; --card-soft:#E0F7FB; --card-dark:rgba(7,11,20,0.86);">
+          <a href="neurology/" class="thumb" aria-label="뉴로온신경과의원 바로가기">
+            <img src="neurology/assets/img/hero-poster.jpg" alt="뉴로온신경과의원 공간 히어로" loading="lazy" />
+            <div class="thumb-tint"></div>
+            <div class="thumb-top">
+              <span class="spec-badge"><span class="spec-dot"></span>신경과</span>
+              <span class="num-badge">15</span>
+            </div>
+            <div class="thumb-title">
+              <span class="en">NEUROON NEUROLOGY</span>
+              <strong>뉴로온신경과의원</strong>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="swatch-pill"><span class="swatch"></span>#0E7490 · Electric Cyan</span>
+              <span>서현역 3번 출구 · 서지훈 대표원장</span>
+            </div>
+            <p class="card-desc">미드나이트 그라파이트와 일렉트릭 시안의 'Neural Signal' 무드. 신경망 라인과 뇌파 그래픽 위에 증상별 검사 동선을 데이터처럼 정리했습니다.</p>
+            <ul class="tags">
+              <li>두통 · 어지럼증</li>
+              <li>손발 저림 · 기억력 검사</li>
+              <li>뇌파 · 근전도 · 신경전도</li>
+              <li>경동맥 · 뇌혈류 초음파</li>
+            </ul>
+            <div class="card-footer">
+              <span class="font-note">서체: <strong>Sora</strong> + Pretendard</span>
+              <a href="neurology/" class="open-btn">사이트 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -848,6 +1109,76 @@
             </div>
             <strong>소아청소년과 · 해뜰</strong>
             <small>허니 앰버 · 자작나무 아치 · 28px</small>
+          </a>
+          <a href="ophthalmology/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0F0D2E"></span>
+              <span style="background:#4338CA"></span>
+              <span style="background:#6D28D9"></span>
+              <span style="background:#F5F5FC"></span>
+            </div>
+            <strong>안과 · 맑은결</strong>
+            <small>Clear Vision · Manrope · 글래스</small>
+          </a>
+          <a href="obgyn/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#2E2422"></span>
+              <span style="background:#B04A43"></span>
+              <span style="background:#F6C9B4"></span>
+              <span style="background:#FFF9F4"></span>
+            </div>
+            <strong>산부인과 · 다온</strong>
+            <small>Gentle Bloom · Lora 세리프 · 생애 주기</small>
+          </a>
+          <a href="urology/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0B1521"></span>
+              <span style="background:#1E3147"></span>
+              <span style="background:#2D6A75"></span>
+              <span style="background:#E3EEF0"></span>
+            </div>
+            <strong>비뇨의학과 · 한결</strong>
+            <small>Discreet Precision · IBM Plex · 프라이버시</small>
+          </a>
+          <a href="plastic/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#0E0D0C"></span>
+              <span style="background:#1E1B18"></span>
+              <span style="background:#C9A96E"></span>
+              <span style="background:#F3EEE6"></span>
+            </div>
+            <strong>성형외과 · 라벨르</strong>
+            <small>Atelier Noir · Bodoni · 다크 골드</small>
+          </a>
+          <a href="korean-medicine/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#1E1C19"></span>
+              <span style="background:#B33A1C"></span>
+              <span style="background:#2F5D50"></span>
+              <span style="background:#F4EFE4"></span>
+            </div>
+            <strong>한의원 · 소담</strong>
+            <small>한지와 먹 · 고운바탕 · 세로쓰기</small>
+          </a>
+          <a href="family/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#262A1C"></span>
+              <span style="background:#4B5E2A"></span>
+              <span style="background:#D9A43A"></span>
+              <span style="background:#F6F1E7"></span>
+            </div>
+            <strong>가정의학과 · 우리동네</strong>
+            <small>Home Doctor · Nunito · 손그림 포인트</small>
+          </a>
+          <a href="neurology/" class="palette-item">
+            <div class="palette-bar">
+              <span style="background:#070B14"></span>
+              <span style="background:#182233"></span>
+              <span style="background:#22D3EE"></span>
+              <span style="background:#F2F5F8"></span>
+            </div>
+            <strong>신경과 · 뉴로온</strong>
+            <small>Neural Signal · Sora · 뇌파 라인</small>
           </a>
         </div>
       </div>

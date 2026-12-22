@@ -591,42 +591,13 @@
     <div class="clinic-match reveal" id="clinicMatch">
       <div class="bodymap" aria-label="부위 선택 도해">
         <div class="bodymap-figure">
-          <svg class="bodymap-svg" viewBox="0 0 300 620" aria-hidden="true">
-            <g class="bm-ruler">
-              <path d="M22 30v560"/>
-              <path d="M22 30h8M22 90h5M22 150h8M22 210h5M22 270h8M22 330h5M22 390h8M22 450h5M22 510h8M22 570h5"/>
-            </g>
-            <g class="bm-guide">
-              <path d="M40 120h220M40 210h220M40 298h220M40 425h220M40 548h220"/>
-            </g>
-            <path class="bm-outline" d="M150 34c-14 0-24 10.5-24 24s10 24 24 24 24-10.5 24-24-10-24-24-24zM118 106c-12 3-20 10-22 22l-14 82-10 82M182 106c12 3 20 10 22 22l14 82 10 82M108 130c-4 54 4 110 14 166M192 130c4 54-4 110-14 166M120 300l-4 125-4 123M180 300l4 125 4 123"/>
-            <g class="bm-bone">
-              <path d="M150 82v22"/>
-              <path d="M150 104c-3 46 3 96 0 146v42"/>
-              <path d="M100 120q50-14 100 0"/>
-              <path d="M100 120 84 210 74 290 70 312M200 120l16 90 10 80 4 22"/>
-              <path d="M122 292q28 14 56 0"/>
-              <path d="M126 298 120 425 116 548 98 566M174 298l6 127 4 123 18 18"/>
-            </g>
-            <g class="bm-vert">
-              <path d="M145 114h10M145 128h10M144 142h12M144 156h12M144 170h12M144 184h12M144 198h12M144 212h12M144 226h12M143 240h14M143 254h14M143 268h14M144 282h12"/>
-            </g>
-            <g class="bm-joint">
-              <circle cx="150" cy="104" r="4.5"/>
-              <circle cx="100" cy="120" r="5"/><circle cx="200" cy="120" r="5"/>
-              <circle cx="84" cy="210" r="5"/><circle cx="216" cy="210" r="5"/>
-              <circle cx="74" cy="290" r="4.5"/><circle cx="226" cy="290" r="4.5"/>
-              <circle cx="126" cy="298" r="5"/><circle cx="174" cy="298" r="5"/>
-              <circle cx="120" cy="425" r="5.5"/><circle cx="180" cy="425" r="5.5"/>
-              <circle cx="116" cy="548" r="5"/><circle cx="184" cy="548" r="5"/>
-            </g>
-          </svg>
-          <button type="button" class="bm-spot" data-spot="spine" style="--x:50%;--y:30.6%" aria-label="척추 목·허리 클리닉 보기"><span class="bm-spot-label" data-side="right">척추</span></button>
-          <button type="button" class="bm-spot" data-spot="shoulder" style="--x:66.7%;--y:19.4%" aria-label="어깨 관절 클리닉 보기"><span class="bm-spot-label" data-side="right">어깨</span></button>
-          <button type="button" class="bm-spot" data-spot="elbow" style="--x:28%;--y:33.9%" aria-label="팔꿈치·손목 클리닉 보기"><span class="bm-spot-label" data-side="left">팔꿈치·손목</span></button>
-          <button type="button" class="bm-spot" data-spot="sports" style="--x:41%;--y:58%" aria-label="스포츠 손상·재활 클리닉 보기"><span class="bm-spot-label" data-side="left">스포츠 손상</span></button>
-          <button type="button" class="bm-spot" data-spot="knee" style="--x:60%;--y:68.5%" aria-label="무릎·연골 클리닉 보기"><span class="bm-spot-label" data-side="right">무릎</span></button>
-          <button type="button" class="bm-spot" data-spot="foot" style="--x:38.7%;--y:88.4%" aria-label="족부·발목 클리닉 보기"><span class="bm-spot-label" data-side="left">족부·발목</span></button>
+          <img class="bodymap-photo" src="assets/img/anatomy-body.jpg" alt="" width="600" height="1240" loading="lazy" decoding="async">
+          <button type="button" class="bm-spot" data-spot="spine" style="--x:50%;--y:35%" aria-label="척추 목·허리 클리닉 보기"><span class="bm-spot-label" data-side="right">척추</span></button>
+          <button type="button" class="bm-spot" data-spot="shoulder" style="--x:73.5%;--y:22.5%" aria-label="어깨 관절 클리닉 보기"><span class="bm-spot-label" data-side="right">어깨</span></button>
+          <button type="button" class="bm-spot" data-spot="elbow" style="--x:24%;--y:42.5%" aria-label="팔꿈치·손목 클리닉 보기"><span class="bm-spot-label" data-side="left">팔꿈치·손목</span></button>
+          <button type="button" class="bm-spot" data-spot="sports" style="--x:37.5%;--y:65%" aria-label="스포츠 손상·재활 클리닉 보기"><span class="bm-spot-label" data-side="left">스포츠 손상</span></button>
+          <button type="button" class="bm-spot" data-spot="knee" style="--x:62%;--y:74%" aria-label="무릎·연골 클리닉 보기"><span class="bm-spot-label" data-side="right">무릎</span></button>
+          <button type="button" class="bm-spot" data-spot="foot" style="--x:37%;--y:92.5%" aria-label="족부·발목 클리닉 보기"><span class="bm-spot-label" data-side="left">족부·발목</span></button>
         </div>
         <p class="bodymap-caption"><span class="en">Anatomy Map</span> 표시된 부위를 누르면 해당 클리닉이 열립니다.</p>
       </div>

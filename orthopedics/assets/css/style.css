@@ -875,13 +875,14 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
   max-width: 280px;
   aspect-ratio: 300 / 620;
 }
-.bodymap-svg { width: 100%; height: 100%; overflow: visible; }
-.bm-ruler path { fill: none; stroke: var(--line); stroke-width: 1; }
-.bm-guide path { fill: none; stroke: var(--line-soft); stroke-width: 1; stroke-dasharray: 2 5; }
-.bm-outline { fill: none; stroke: #C2D2E8; stroke-width: 1; stroke-dasharray: 3 4; }
-.bm-bone path { fill: none; stroke: var(--accent-mid); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.bm-vert path { fill: none; stroke: var(--accent); stroke-width: 1.4; stroke-linecap: round; }
-.bm-joint circle { fill: var(--surface); stroke: var(--accent-mid); stroke-width: 1.4; }
+.bodymap-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: #E9E9E7;
+}
 
 .bm-spot {
   position: absolute;
