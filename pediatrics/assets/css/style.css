@@ -827,6 +827,8 @@ dialog { border: 0; padding: 0; color: var(--ink); }
 @media (max-width: 1080px) {
   :root { --header-h: 72px; }
   .header-actions { margin-left: auto; }
+  /* 흐림 효과가 있으면 fixed 메뉴 패널이 헤더 높이에 갇힌다 */
+  .site-header, .site-header.is-scrolled { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .hamburger { display: block; }
   .header-call { display: none; }
   .main-nav {

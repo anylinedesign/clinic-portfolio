@@ -959,6 +959,8 @@ table { border-collapse: collapse; width: 100%; }
   .section-head { grid-template-columns: 1fr; gap: 0; margin-bottom: 48px; }
   .section-head .eyebrow { margin-top: 0; }
 
+  /* 흐림 효과가 있으면 fixed 메뉴 패널이 헤더 높이에 갇힌다 */
+  .site-header.scrolled, .site-header.menu-open { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .hamburger { display: block; margin-right: -10px; }
   .header-cta { display: none; }
   .header-actions { margin-left: auto; }

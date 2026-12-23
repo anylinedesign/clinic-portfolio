@@ -154,7 +154,7 @@ h3 { line-height: 1.45; }
 }
 .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); }
 .nav-mobile-foot { display: none; }
-.header-actions { display: flex; align-items: center; gap: 12px; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; }
 .hamburger { display: none; width: 46px; height: 46px; position: relative; }
 .hamburger span { position: absolute; left: 11px; right: 11px; height: 2px; background: var(--meok); transition: transform .3s var(--ease), top .3s var(--ease); }
 .hamburger span:first-child { top: 18px; }
@@ -377,11 +377,11 @@ h3 { line-height: 1.45; }
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(3, clamp(180px, 19vw, 250px));
   grid-template-areas:
-    "entrance courtyard courtyard waiting"
+    "entrance lounge lounge waiting"
     "entrance counter room waiting"
     "deco deco room waiting";
 }
-.g-entrance { grid-area: entrance; } .g-courtyard { grid-area: courtyard; } .g-waiting { grid-area: waiting; }
+.g-entrance { grid-area: entrance; } .g-lounge { grid-area: lounge; } .g-waiting { grid-area: waiting; }
 .g-counter { grid-area: counter; } .g-room { grid-area: room; } .g-deco { grid-area: deco; }
 .gallery-btn { position: relative; width: 100%; height: 100%; overflow: hidden; display: block; background: var(--hanji-deep); }
 .gallery-btn img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--ease); }
@@ -647,7 +647,7 @@ img.is-missing { opacity: 0; }
   .gallery {
     grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-rows: 160px;
     grid-template-areas:
-      "courtyard courtyard"
+      "lounge lounge"
       "entrance waiting"
       "entrance waiting"
       "counter room"

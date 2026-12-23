@@ -199,7 +199,7 @@ body.is-locked { overflow: hidden; }
 .site-header.is-top:not(.nav-open) .nav-list a.is-current { color: #fff; background: rgba(255, 255, 255, .16); }
 .nav-mobile-extra { display: none; }
 
-.header-actions { display: flex; align-items: center; gap: 14px; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 14px; }
 .header-tel { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; font-variant-numeric: tabular-nums; }
 .header-tel svg { width: 18px; height: 18px; fill: currentColor; }
 .hamburger { display: none; width: 44px; height: 44px; border-radius: 50%; position: relative; }
