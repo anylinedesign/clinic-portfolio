@@ -274,8 +274,7 @@
 	transition: filter .2s;
 }
 .pk-wrap .cm-btn:hover { filter: brightness(.94); }
-.pk-end { padding: 64px 20px 0; }
-.pk-end p { margin-top: 16px; font-size: 15px; color: var(--c-text-sub); }
+.pk-sum-foot { margin-top: 16px; font-size: 15px; color: var(--c-text-sub); }
 
 /* 반응형 */
 @container sub (width < 1100px) {
@@ -349,7 +348,6 @@
 	.pk-grid li:last-child { grid-column: 1 / -1; width: calc(50% - 5px); margin: 0 auto; }
 	.pk-thumb { border-radius: 7px; }
 	.pk-grid b { margin-top: 7px; font-size: 16px; }
-	.pk-end { padding: 40px 16px 0; }
 	.pk-mkt-lead { font-size: 16px; }
 	.pk-why { padding-left: 16px; padding-right: 16px; }
 	.pk-why-body p { font-size: 16px; }
