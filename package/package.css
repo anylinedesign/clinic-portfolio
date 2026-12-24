@@ -26,9 +26,9 @@
 }
 /* 기본값 정리: 패키지형 본문 안에만 적용 */
 .pk-wrap, .pk-wrap *, .pk-wrap *::before, .pk-wrap *::after { box-sizing: border-box; }
-:where(.pk-wrap) :is(h2, h3, h4, p, ul, dl, dd) { margin: 0; }
+:where(.pk-wrap) :is(h2, h3, h4, p, ul, ol, dl, dd) { margin: 0; }
 :where(.pk-wrap) :is(h2, h3, h4) { font-size: inherit; font-weight: inherit; }
-:where(.pk-wrap) ul { padding: 0; list-style: none; }
+:where(.pk-wrap) :is(ul, ol) { padding: 0; list-style: none; }
 :where(.pk-wrap) img { max-width: 100%; border: 0; vertical-align: top; }
 :where(.pk-wrap) a { color: inherit; text-decoration: none; }
 :where(.pk-wrap) :focus-visible { outline: 2px solid var(--ml-ui); outline-offset: 2px; }
@@ -76,11 +76,12 @@
 
 /* 제작비 0원 */
 .pk-zero { padding-bottom: 0; }
-.pk-zero .pk-h { font-size: 42px; }
-.pk-zero b { margin-left: 6px; font-size: 1.5em; font-weight: 800; letter-spacing: -2px; color: var(--ml-primary); }
+.pk-zero .pk-h { font-size: 60px; line-height: 1.25; font-weight: 800; letter-spacing: -3px; }
+.pk-zero b { color: var(--ml-primary); }
 
 /* 구성 설명: 실제 화면 + 번호 상자 + 설명 */
-.pk-build { padding-left: 20px; padding-right: 20px; }
+.pk-build { padding-top: 14px; padding-left: 20px; padding-right: 20px; }
+.pk-build .pk-h { font-size: 28px; font-weight: 600; letter-spacing: -1px; }
 .pk-desc { margin-top: 10px; }
 .pk-map { position: relative; width: 500px; margin: 48px auto 0; }
 .pk-shot { position: relative; border: 8px solid var(--pk-frame); border-radius: 16px; background: var(--pk-frame); box-shadow: 0 24px 50px rgba(37, 37, 37, .2); }
@@ -282,6 +283,8 @@
 	.pk-sec { padding: 76px 24px; }
 	.pk-title b { font-size: 64px; letter-spacing: -3px; }
 	.pk-zero { padding-bottom: 0; }
+	.pk-zero .pk-h { font-size: 52px; }
+	.pk-build { padding-top: 12px; }
 	.pk-map { width: auto; max-width: 500px; }
 	.pk-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; width: 700px; max-width: calc(100cqw - 48px); margin: 36px 0 0 50%; transform: translateX(-50%); }
 	.pk-note, .pk-note.is-l, .pk-note.is-r { position: static; width: auto; text-align: left; }
@@ -306,7 +309,8 @@
 	.pk-h { font-size: 30px; }
 	.pk-title { font-size: 28px; letter-spacing: -1px; }
 	.pk-title b { font-size: 52px; letter-spacing: -2.5px; }
-	.pk-zero .pk-h { font-size: 32px; }
+	.pk-zero .pk-h { font-size: 40px; letter-spacing: -2px; }
+	.pk-build .pk-h { font-size: 23px; }
 	.pk-shot { display: none; }
 	.pk-map { max-width: none; margin-top: 30px; }
 	.pk-notes { gap: 24px 12px; width: auto; max-width: none; margin: 0; transform: none; }
@@ -330,9 +334,9 @@
 	.pk-title { margin-top: 16px; font-size: 21px; }
 	.pk-title b { font-size: 39px; letter-spacing: -2px; }
 	.pk-zero { padding-bottom: 0; }
-	.pk-zero .pk-h { font-size: 25px; }
-	.pk-build { padding-left: 16px; padding-right: 16px; }
-	.pk-build .pk-h br { display: none; }
+	.pk-zero .pk-h { font-size: 27px; letter-spacing: -1.5px; }
+	.pk-build { padding-top: 10px; padding-left: 16px; padding-right: 16px; }
+	.pk-build .pk-h { font-size: 19px; letter-spacing: -.5px; }
 	.pk-note b { gap: 6px; font-size: 16px; }
 	.pk-note b i { width: 20px; height: 20px; font-size: 12px; }
 	.pk-care { margin-top: 44px; padding: 20px 0; }
