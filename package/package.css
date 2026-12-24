@@ -374,3 +374,40 @@
 	.pk-roll img { animation: none; }
 	.pk-roll img:first-child { opacity: 1; }
 }
+
+/* 상담 신청 모달: body 끝으로 옮겨서 띄우므로 .pk-wrap 밖에서도 서도록 값을 직접 둔다 */
+.pk-modal-open { overflow: hidden; }
+.pk-modal { position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center; padding: 20px; overflow-y: auto; background: rgba(20, 20, 20, .6); font-family: var(--ff-main, 'Pretendard', 'Noto Sans KR', sans-serif); font-size: 16px; line-height: 1.6; letter-spacing: -.5px; color: #333; word-break: keep-all; }
+.pk-modal[hidden], .pk-modal [hidden] { display: none; }
+.pk-modal, .pk-modal * { box-sizing: border-box; }
+.pk-modal-box { position: relative; width: 100%; max-width: 440px; margin: auto; padding: 40px 36px 36px; border-radius: 20px; background: #fff; box-shadow: 0 30px 70px rgba(0, 0, 0, .3); text-align: left; }
+.pk-modal-box:focus { outline: 0; }
+.pk-modal-x { position: absolute; right: 14px; top: 14px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.pk-modal-x::before, .pk-modal-x::after { content: ""; position: absolute; left: 10px; top: 19px; width: 20px; height: 2px; background: #333; transform: rotate(45deg); }
+.pk-modal-x::after { transform: rotate(-45deg); }
+.pk-modal-x:hover { background: #f1f1f1; }
+.pk-form-title { margin: 0; font-size: 26px; line-height: 1.3; font-weight: 800; letter-spacing: -1px; color: #000; }
+.pk-form-lead { margin: 6px 0 22px; font-size: 15px; color: #666; }
+.pk-field { display: block; margin-top: 14px; }
+.pk-field span { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700; color: #000; }
+.pk-field input { width: 100%; height: 48px; padding: 0 14px; border: 1px solid #d9d9d9; border-radius: 10px; background: #fff; font: inherit; color: #000; }
+.pk-field input::placeholder { color: #999; }
+.pk-field input:focus { border-color: #c74532; outline: 2px solid rgba(199, 69, 50, .2); outline-offset: 0; }
+.pk-agree { display: flex; align-items: flex-start; gap: 8px; margin-top: 20px; font-size: 14px; font-weight: 600; color: #000; cursor: pointer; }
+.pk-agree input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #c74532; }
+.pk-agree-note { margin: 6px 0 0 26px; font-size: 12px; line-height: 1.5; color: #777; }
+.pk-form-err { min-height: 21px; margin: 12px 0 0; font-size: 14px; line-height: 1.5; font-weight: 600; color: #a72b1a; }
+.pk-form-submit { display: block; width: 100%; height: 54px; margin-top: 8px; padding: 0; border: 0; border-radius: 12px; background: #c74532; font: inherit; font-size: 18px; font-weight: 700; color: #fff; cursor: pointer; }
+.pk-form-submit:hover { background: #a72b1a; }
+.pk-form-submit:disabled { background: #999; cursor: default; }
+.pk-modal :is(button, a):focus-visible { outline: 2px solid #c74532; outline-offset: 2px; }
+.pk-done { padding: 26px 0 0; text-align: center; }
+.pk-done-title { display: block; font-size: 28px; line-height: 1.3; font-weight: 800; letter-spacing: -1px; color: #000; }
+.pk-done-title:focus { outline: 0; }
+.pk-done p { margin: 10px 0 26px; color: #666; }
+@media (max-width: 480px) {
+	.pk-modal { padding: 12px; }
+	.pk-modal-box { padding: 34px 20px 24px; border-radius: 16px; }
+	.pk-form-title { font-size: 22px; }
+	.pk-done-title { font-size: 24px; }
+}

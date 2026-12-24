@@ -292,11 +292,41 @@
 				</dl>
 			</div>
 			<p class="pk-sum-note">마케팅 4종만 따로 신청해도 월 39만 원입니다.<br><b>패키지형은 같은 금액에 홈페이지 제작과 관리를 더했습니다.</b></p>
-			<div class="cm-cta-row"><a class="cm-btn" href="https://www.medi-love.net/main/sub.html?pageCode=10" target="_blank" rel="noopener">상담 신청</a></div>
+			<div class="cm-cta-row"><a class="cm-btn" href="https://www.medi-love.net/main/sub.html?pageCode=10" target="_blank" rel="noopener" data-pk-ask>상담 신청</a></div>
 			<p class="pk-sum-foot">도메인 비용, 페이지 추가, 별도 기능 개발은 따로 안내해 드립니다.</p>
 		</section>
 
+		<!-- 상담 신청 모달: package.js 가 body 끝으로 옮겨서 띄운다 -->
+		<div class="pk-modal" id="pk-ask" hidden>
+			<div class="pk-modal-box" role="dialog" aria-modal="true" aria-labelledby="pk-ask-title" tabindex="-1">
+				<button type="button" class="pk-modal-x" data-pk-close aria-label="닫기"></button>
+				<form class="pk-form" name="pkAskForm" method="post" action="/user/module/inquiry/process.php" target="pkAskFrame" novalidate>
+					<h3 class="pk-form-title" id="pk-ask-title">상담 신청</h3>
+					<p class="pk-form-lead">남겨 주시면 담당자가 확인하고 연락드립니다.</p>
+					<input type="hidden" name="cryptKey">
+					<input type="hidden" name="pageCode" value="10">
+					<input type="hidden" name="phone1">
+					<input type="hidden" name="phone2">
+					<input type="hidden" name="phone3">
+					<label class="pk-field"><span>병원명</span><input type="text" name="groupName" autocomplete="organization" placeholder="병원명을 입력하세요" data-pk-msg="병원명을 입력하세요"></label>
+					<label class="pk-field"><span>이름</span><input type="text" name="name" autocomplete="name" placeholder="담당자 이름을 입력하세요" data-pk-msg="이름을 입력하세요"></label>
+					<label class="pk-field"><span>연락처</span><input type="tel" name="pkPhone" inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="010-0000-0000" data-pk-msg="연락처를 입력하세요"></label>
+					<label class="pk-field"><span>이메일</span><input type="email" name="email" autocomplete="email" placeholder="이메일을 입력하세요" data-pk-msg="이메일을 입력하세요"></label>
+					<label class="pk-agree"><input type="checkbox" name="agree" value="Y"> 상담을 위한 개인정보 수집·이용에 동의합니다</label>
+					<p class="pk-agree-note">수집 항목: 병원명, 이름, 연락처, 이메일 / 이용 목적: 상담과 견적 안내 / 보관 기간: 상담 처리 종료 시까지</p>
+					<p class="pk-form-err" role="alert" aria-live="assertive"></p>
+					<button type="submit" class="pk-form-submit">신청하기</button>
+				</form>
+				<div class="pk-done" hidden>
+					<strong class="pk-done-title" tabindex="-1">접수되었습니다.</strong>
+					<p>담당자가 확인하고 남겨 주신 연락처로 연락드리겠습니다.</p>
+					<button type="button" class="pk-form-submit" data-pk-close>확인</button>
+				</div>
+			</div>
+			<iframe class="pk-modal-frame" name="pkAskFrame" title="상담 신청 전송" hidden></iframe>
+		</div>
 	</main>
 </div>
+	<script src="package.js" defer></script>
 </body>
 </html>
