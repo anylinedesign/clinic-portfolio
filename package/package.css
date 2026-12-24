@@ -41,37 +41,96 @@
 .pk-sec { padding: 88px 40px; }
 .pk-h { font-size: 36px; line-height: 1.35; font-weight: 700; letter-spacing: -1.5px; color: var(--c-text-strong); }
 
-/* 가격 */
+/* 타이틀과 기기 전환 */
 .pk-hero { padding-top: 16px; }
 .pk-ask { font-size: 20px; line-height: 1.5; }
 .pk-ask b { display: block; }
-.pk-price { margin-top: 24px; font-size: 38px; line-height: 1.3; font-weight: 700; letter-spacing: -1.5px; color: var(--c-text-strong); }
-.pk-price b { display: block; font-size: 96px; line-height: 1.15; font-weight: 800; letter-spacing: -5px; color: var(--ml-primary); }
-.pk-vat { margin-top: 6px; font-size: 16px; color: var(--c-text-sub); }
+.pk-title { margin-top: 22px; font-size: 36px; line-height: 1.3; font-weight: 700; letter-spacing: -1.5px; color: var(--c-text-strong); }
+.pk-title b { display: block; font-size: 78px; line-height: 1.2; font-weight: 800; letter-spacing: -4px; color: var(--ml-primary); }
 .pk-stage { margin-top: 40px; padding: 56px 40px 72px; background: var(--pk-mist); }
 .pk-device { position: relative; max-width: 780px; margin: 0 auto; padding-right: 50px; }
 .pk-screen { overflow: hidden; border: 9px solid var(--pk-frame); border-radius: 16px; box-shadow: 0 20px 40px rgba(37, 37, 37, .2); }
 .pk-phone { overflow: hidden; border: 7px solid var(--pk-frame); border-radius: 32px; background: var(--pk-frame); box-shadow: 0 16px 36px rgba(37, 37, 37, .24); }
 .pk-phone img { border-radius: 24px; }
 .pk-device .pk-phone { position: absolute; right: 0; bottom: -32px; width: 184px; }
+/* 샘플 15종이 3초씩 차례로 보인다. 뒤 장이 앞 장 위에 다 올라온 뒤 앞 장이 빠져 바탕이 비치지 않는다 */
+.pk-roll { position: relative; }
+.pk-roll img { opacity: 0; animation: pk-roll 45s linear infinite; }
+.pk-roll img + img { position: absolute; left: 0; top: 0; height: 100%; object-fit: cover; }
+.pk-roll img:nth-child(1) { animation-delay: -0.6s; }
+.pk-roll img:nth-child(2) { animation-delay: 2.4s; }
+.pk-roll img:nth-child(3) { animation-delay: 5.4s; }
+.pk-roll img:nth-child(4) { animation-delay: 8.4s; }
+.pk-roll img:nth-child(5) { animation-delay: 11.4s; }
+.pk-roll img:nth-child(6) { animation-delay: 14.4s; }
+.pk-roll img:nth-child(7) { animation-delay: 17.4s; }
+.pk-roll img:nth-child(8) { animation-delay: 20.4s; }
+.pk-roll img:nth-child(9) { animation-delay: 23.4s; }
+.pk-roll img:nth-child(10) { animation-delay: 26.4s; }
+.pk-roll img:nth-child(11) { animation-delay: 29.4s; }
+.pk-roll img:nth-child(12) { animation-delay: 32.4s; }
+.pk-roll img:nth-child(13) { animation-delay: 35.4s; }
+.pk-roll img:nth-child(14) { animation-delay: 38.4s; }
+.pk-roll img:nth-child(15) { animation-delay: 41.4s; }
+@keyframes pk-roll { 0% { opacity: 0; } 1.33% { opacity: 1; } 8% { opacity: 1; } 9.33% { opacity: 0; } 100% { opacity: 0; } }
 
-/* 홈페이지 */
-.pk-free { display: flex; justify-content: center; gap: 14px; margin-top: 32px; }
-.pk-free p { display: flex; align-items: center; justify-content: center; gap: 12px; min-width: 250px; padding: 14px 26px; border-radius: 10px; background: var(--c-surface); font-weight: 600; color: var(--c-text-strong); }
-.pk-free s { font-weight: 400; color: var(--c-text-sub); }
-.pk-free b { font-size: 28px; line-height: 1.3; font-weight: 800; letter-spacing: -1px; color: var(--ml-primary-dark); }
-.pk-parts { display: grid; grid-template-columns: 1fr 260px 1fr; gap: 0 68px; align-items: center; margin-top: 60px; }
-.pk-parts ul { display: grid; gap: 110px; }
-.pk-parts li { position: relative; font-size: 16px; line-height: 1.6; }
-.pk-parts li b { display: block; margin-bottom: 2px; font-size: 22px; letter-spacing: -1px; }
-.pk-left { text-align: right; }
-.pk-right { text-align: left; }
-.pk-parts li::after { content: ""; position: absolute; top: 17px; width: 50px; height: 1px; background: var(--ml-primary); }
-.pk-parts li::before { content: ""; position: absolute; top: 13px; z-index: 1; width: 9px; height: 9px; border-radius: 50%; background: var(--ml-primary); }
-.pk-left li::after { left: calc(100% + 14px); }
-.pk-left li::before { left: calc(100% + 60px); }
-.pk-right li::after { right: calc(100% + 14px); }
-.pk-right li::before { right: calc(100% + 60px); }
+/* 제작비 0원 */
+.pk-zero { padding-bottom: 0; }
+.pk-zero .pk-h { font-size: 42px; }
+.pk-zero b { margin-left: 6px; font-size: 1.5em; font-weight: 800; letter-spacing: -2px; color: var(--ml-primary); }
+
+/* 구성 설명: 실제 화면 + 번호 상자 + 설명 */
+.pk-build { padding-left: 20px; padding-right: 20px; }
+.pk-desc { margin-top: 10px; }
+.pk-map { position: relative; width: 500px; margin: 48px auto 0; }
+.pk-shot { position: relative; border: 8px solid var(--pk-frame); border-radius: 16px; background: var(--pk-frame); box-shadow: 0 24px 50px rgba(37, 37, 37, .2); }
+.pk-shot img { border-radius: 9px; }
+.pk-box { position: absolute; border: 2px solid var(--ml-primary); border-radius: 6px; background: rgba(199, 69, 50, .06); }
+.pk-box b { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: var(--ml-primary); font-size: 12px; line-height: 22px; letter-spacing: 0; text-align: center; color: #fff; }
+.pk-box--1 { left: 7.37%; top: 13.73%; width: 26.53%; height: 1.54%; }
+.pk-box--2 { left: 66.32%; top: 6.43%; width: 26.39%; height: 8.84%; }
+.pk-box--3 { left: 93.40%; top: 5.41%; width: 6.32%; height: 7.91%; }
+.pk-box--4 { left: 5.96%; top: 20.81%; width: 88.14%; height: 18.73%; }
+.pk-box--5 { left: 5.96%; top: 43.28%; width: 88.14%; height: 16.44%; }
+.pk-box--6 { left: 7.37%; top: 69.12%; width: 37.82%; height: 13.77%; }
+.pk-box--7 { left: 45.75%; top: 69.12%; width: 46.95%; height: 13.77%; }
+.pk-box--8 { left: 15.09%; top: 98.21%; width: 8.91%; height: 1.04%; }
+.pk-note { position: absolute; width: 250px; font-size: 15px; line-height: 1.55; }
+.pk-note img { display: none; }
+.pk-note b { display: flex; align-items: center; gap: 8px; margin-bottom: 2px; font-size: 20px; letter-spacing: -1px; }
+.pk-note b i { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--ml-primary); font-size: 13px; font-weight: 700; letter-spacing: 0; color: #fff; }
+.pk-note span { display: block; }
+.pk-note.is-l { right: calc(100% + 30px); text-align: right; }
+.pk-note.is-l b { flex-direction: row-reverse; }
+.pk-note.is-r { left: calc(100% + 30px); text-align: left; }
+.pk-note::after { content: ""; position: absolute; top: 15px; width: var(--pk-l); height: 1px; background: var(--ml-primary); }
+.pk-note::before { content: ""; position: absolute; top: 11px; z-index: 1; width: 9px; height: 9px; border-radius: 50%; background: var(--ml-primary); }
+.pk-note.is-l::after { left: calc(100% + 8px); }
+.pk-note.is-l::before { left: calc(100% + 4px + var(--pk-l)); }
+.pk-note.is-r::after { right: calc(100% + 8px); }
+.pk-note.is-r::before { right: calc(100% + 4px + var(--pk-l)); }
+.pk-note--1 { top: 229px; --pk-l: 66px; }
+.pk-note--2 { top: 225px; --pk-l: 65px; }
+.pk-note--3 { top: 103px; --pk-l: 31px; }
+.pk-note--4 { top: 375px; --pk-l: 59px; }
+.pk-note--5 { top: 748px; --pk-l: 59px; }
+.pk-note--6 { top: 1163px; --pk-l: 66px; }
+.pk-note--7 { top: 1163px; --pk-l: 65px; }
+.pk-note--8 { top: 1604px; --pk-l: 103px; }
+.pk-care { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 940px; margin: 72px auto 0; padding: 26px 0; border-radius: 14px; background: var(--c-surface); }
+.pk-care li { padding: 0 12px; font-size: 15px; line-height: 1.6; }
+.pk-care li + li { border-left: 1px solid var(--c-line); }
+.pk-care b { display: block; font-size: 19px; letter-spacing: -1px; }
+
+/* 샘플 */
+.pk-samples { background: var(--c-surface); }
+.pk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 20px; margin-top: 40px; }
+.pk-grid a { display: block; }
+.pk-thumb { display: block; overflow: hidden; border-radius: 10px; box-shadow: 0 2px 14px rgba(37, 37, 37, .1); }
+.pk-thumb img { transition: transform .4s ease; }
+.pk-grid a:hover img { transform: scale(1.035); }
+.pk-grid b { display: block; margin-top: 10px; font-size: 18px; }
+.pk-grid a:hover b { color: var(--ml-primary-text-tint); }
 
 /* 마케팅 */
 .pk-mkt { padding-top: 72px; padding-bottom: 76px; background: var(--ml-primary); }
@@ -206,17 +265,6 @@
 .pk-sum-note { margin-top: 28px; }
 .pk-sum .cm-cta-row { margin-top: 32px; }
 
-/* 샘플 */
-.pk-samples { background: var(--c-surface); }
-.pk-desc { margin-top: 10px; }
-.pk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 20px; margin-top: 40px; }
-.pk-grid a { display: block; }
-.pk-thumb { display: block; overflow: hidden; border-radius: 10px; box-shadow: 0 2px 14px rgba(37, 37, 37, .1); }
-.pk-thumb img { transition: transform .4s ease; }
-.pk-grid a:hover img { transform: scale(1.035); }
-.pk-grid b { display: block; margin-top: 10px; font-size: 18px; }
-.pk-grid a:hover b { color: var(--ml-primary-text-tint); }
-
 /* 상담 */
 .pk-wrap .cm-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
 .pk-wrap .cm-btn {
@@ -233,10 +281,15 @@
 @container sub (width < 1100px) {
 	.pk-wrap { padding-left: 20px; padding-right: 20px; }
 	.pk-sec { padding: 76px 24px; }
-	.pk-parts { grid-template-columns: 1fr 220px 1fr; gap: 0 48px; }
-	.pk-parts li::after { width: 30px; }
-	.pk-left li::before { left: calc(100% + 40px); }
-	.pk-right li::before { right: calc(100% + 40px); }
+	.pk-title b { font-size: 64px; letter-spacing: -3px; }
+	.pk-zero { padding-bottom: 0; }
+	.pk-map { width: auto; max-width: 500px; }
+	.pk-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; width: 700px; max-width: calc(100cqw - 48px); margin: 36px 0 0 50%; transform: translateX(-50%); }
+	.pk-note, .pk-note.is-l, .pk-note.is-r { position: static; width: auto; text-align: left; }
+	.pk-note.is-l b { flex-direction: row; }
+	.pk-note::before, .pk-note::after { display: none; }
+	.pk-care { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 0; max-width: 560px; margin-top: 56px; }
+	.pk-care li:nth-child(odd) { border-left: 0; }
 	.pk-circles { gap: 12px; }
 	.pk-circles li { font-size: 15px; }
 	.pk-circles b { font-size: 50px; }
@@ -250,14 +303,17 @@
 	.pk-wrap { padding-top: 30px; padding-bottom: 60px; }
 	.pk-wrap .cm-cta-row { gap: 10px; }
 	.pk-wrap .cm-btn { flex: 1 1 0; min-width: 0; max-width: 200px; height: 52px; padding: 0 8px; font-size: 17px; }
-	.pk-parts { grid-template-columns: 1fr 1fr; gap: 24px 14px; margin-top: 36px; }
-	.pk-parts .pk-phone { grid-column: 1 / -1; order: -1; width: 210px; margin: 0 auto; }
-	.pk-parts ul { display: contents; }
-	.pk-parts li { align-self: start; font-size: 15px; text-align: center; }
-	.pk-parts li:nth-child(2) { order: 1; }
-	.pk-parts li::before, .pk-parts li::after { display: none; }
 	.pk-circles { grid-template-columns: 1fr 1fr; gap: 14px; max-width: 310px; margin-top: 30px; }
 	.pk-h { font-size: 30px; }
+	.pk-title { font-size: 28px; letter-spacing: -1px; }
+	.pk-title b { font-size: 52px; letter-spacing: -2.5px; }
+	.pk-zero .pk-h { font-size: 32px; }
+	.pk-shot { display: none; }
+	.pk-map { max-width: none; margin-top: 30px; }
+	.pk-notes { gap: 24px 12px; width: auto; max-width: none; margin: 0; transform: none; }
+	.pk-note { font-size: 14px; text-align: center; }
+	.pk-note img { display: block; margin-bottom: 10px; border: 1px solid var(--c-line-soft); border-radius: 10px; }
+	.pk-note b { justify-content: center; font-size: 17px; }
 	.pk-why { grid-template-columns: minmax(0, 1fr); gap: 32px; text-align: center; }
 	.pk-why-fig { width: 280px; margin: 0 auto; }
 	.pk-item { grid-template-columns: minmax(0, 1fr); gap: 40px; }
@@ -272,9 +328,16 @@
 	.pk-h { font-size: 26px; letter-spacing: -1px; }
 	.pk-hero { padding-top: 0; }
 	.pk-ask { font-size: 17px; }
-	.pk-price { margin-top: 18px; font-size: 26px; letter-spacing: -1px; }
-	.pk-price b { font-size: 62px; letter-spacing: -3px; }
-	.pk-vat { font-size: 15px; }
+	.pk-title { margin-top: 16px; font-size: 21px; }
+	.pk-title b { font-size: 39px; letter-spacing: -2px; }
+	.pk-zero { padding-bottom: 0; }
+	.pk-zero .pk-h { font-size: 25px; }
+	.pk-build { padding-left: 16px; padding-right: 16px; }
+	.pk-build .pk-h br { display: none; }
+	.pk-note b { gap: 6px; font-size: 16px; }
+	.pk-note b i { width: 20px; height: 20px; font-size: 12px; }
+	.pk-care { margin-top: 44px; padding: 20px 0; }
+	.pk-care b { font-size: 17px; }
 	.pk-stage { margin-top: 26px; padding: 28px 16px 44px; }
 	.pk-device { padding-right: 16px; }
 	.pk-screen { border-width: 5px; border-radius: 10px; }
@@ -282,10 +345,6 @@
 	.pk-phone img { border-radius: 19px; }
 	.pk-device .pk-phone { bottom: -26px; width: 84px; border-width: 4px; border-radius: 15px; }
 	.pk-device .pk-phone img { border-radius: 10px; }
-	.pk-free { flex-direction: column; gap: 8px; margin-top: 24px; }
-	.pk-free p { min-width: 0; padding: 11px 16px; }
-	.pk-free b { font-size: 25px; }
-	.pk-parts li b { font-size: 18px; }
 	.pk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 10px; margin-top: 28px; }
 	.pk-grid li:last-child { grid-column: 1 / -1; width: calc(50% - 5px); margin: 0 auto; }
 	.pk-thumb { border-radius: 7px; }
@@ -308,4 +367,8 @@
 	.pk-bill dt { font-size: 15px; }
 	.pk-sum-lead, .pk-sum-note { font-size: 16px; }
 }
-@media (prefers-reduced-motion: reduce) { .pk-thumb img, .pk-circles li { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+	.pk-thumb img, .pk-circles li { transition: none; }
+	.pk-roll img { animation: none; }
+	.pk-roll img:first-child { opacity: 1; }
+}
