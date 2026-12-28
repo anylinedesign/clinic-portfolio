@@ -136,7 +136,7 @@
 /* 마케팅 */
 .pk-mkt { padding-top: 72px; padding-bottom: 76px; background: var(--ml-primary); }
 .pk-mkt .pk-h { color: #fff; }
-.pk-circles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; max-width: 900px; margin: 44px auto 0; }
+.pk-circles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 660px; margin: 44px auto 0; }
 .pk-circles li { position: relative; transition: transform .25s; display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 50%; background: #fff; font-weight: 700; color: var(--c-text-strong); }
 .pk-circles span { font-size: 22px; line-height: 1.1; color: var(--ml-primary); }
 .pk-circles b { margin-right: 4px; font-size: 66px; font-weight: 800; letter-spacing: -3px; color: inherit; }
