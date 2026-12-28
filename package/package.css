@@ -263,6 +263,8 @@
 .pk-bill-total dt { font-size: 18px; color: #fff; }
 .pk-bill-total dd { text-align: right; font-size: 13px; font-weight: 500; color: #fff; }
 .pk-bill-total b { display: block; font-size: 34px; line-height: 1.25; font-weight: 800; letter-spacing: -1.5px; color: #fff; }
+.pk-setup { max-width: 620px; margin: 16px auto 0; padding: 16px 22px; border-radius: 14px; background: var(--c-surface); font-size: 14px; line-height: 1.6; text-align: left; color: var(--c-text-sub); }
+.pk-setup b { display: block; margin-bottom: 2px; font-size: 15px; font-weight: 700; color: var(--c-text); }
 .pk-sum-note { margin-top: 28px; }
 .pk-sum .cm-cta-row { margin-top: 32px; }
 
