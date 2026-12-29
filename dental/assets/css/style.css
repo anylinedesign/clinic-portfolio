@@ -1252,3 +1252,8 @@ table { border-collapse: collapse; width: 100%; }
   .site-header, .quick, .hero-media, .hero-video-toggle, .consult-form { display: none !important; }
   .hero { min-height: auto; color: var(--ink); background: none; }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 75% 50%; }
+}

@@ -1007,3 +1007,8 @@ dialog { border: 0; padding: 0; color: var(--ink); }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 68% 50%; }
+}

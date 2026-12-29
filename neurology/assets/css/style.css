@@ -688,3 +688,8 @@ body.is-locked { overflow: hidden; }
   .wave-a { stroke-dashoffset: 0; opacity: .75; }
   .route-line::after { transform: none; }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 60% 50%; }
+}

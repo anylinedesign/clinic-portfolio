@@ -2024,3 +2024,8 @@ table { border-collapse: collapse; width: 100%; }
   .hero-title, .hero-lead { color: var(--ink); text-shadow: none; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 80% 50%; }
+}

@@ -559,3 +559,8 @@ ul, ol { padding: 0; list-style: none; }
   .lb-next { right: calc(50% - 56px); }
   .lb-figure img { max-height: calc(100vh - 220px); }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 65% 50%; }
+}

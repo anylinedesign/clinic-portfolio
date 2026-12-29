@@ -919,3 +919,8 @@ body.lock { overflow: hidden; }
   .hero { min-height: 0; color: var(--ink); background: none; }
   .section--dark, .section--warm { background: none; color: var(--ink); }
 }
+
+/* 히어로 영상: 모바일에서 인물이 보이도록 가로 위치를 옮긴다 */
+@media (max-width: 767px) {
+  .hero-video { object-position: 68% 50%; }
+}
